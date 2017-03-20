@@ -9,7 +9,7 @@
 
 **Templates**
 
-* [Application](ApplicationTemplate)
+* [Application](Application-Template)
 
 **Documentation**
 
