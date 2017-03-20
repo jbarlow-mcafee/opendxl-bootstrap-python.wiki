@@ -13,6 +13,6 @@ listen for DXL events and/or register DXL services.
 
 | Name | Required | Description |
 | -----|----------| ------------|
-| col 3 is      | right-aligned | $1600 |
+| name | yes | The name of the application (will be used for the Python package name) |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
