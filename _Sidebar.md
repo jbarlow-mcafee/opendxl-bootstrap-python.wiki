@@ -10,5 +10,4 @@
 **Documentation**
 
   * [Release Documentation](https://opendxl.github.io/opendxl-bootstrap-python/pydoc) 
-   * (Steps to install and run the application)
 
