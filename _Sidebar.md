@@ -9,7 +9,7 @@
 
 **Templates**
 
-* [[Application]]
+* [[Application][ApplicationTemplate]]
 
 **Documentation**
 
