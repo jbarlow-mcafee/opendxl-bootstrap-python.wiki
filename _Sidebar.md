@@ -14,7 +14,7 @@
 **Templates**
 
 * [Application](Application-Template)
-  * [Configuration](Application-Template#configuration)
+  * [Configuration File](Application-Template#configuration-file)
 
 **Documentation**
 
