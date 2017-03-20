@@ -8,7 +8,6 @@ listen for DXL events and/or register DXL services.
 ## Example
 
 ```
-
 [Application]
 name=myapp
 fullName=My DXL Application
