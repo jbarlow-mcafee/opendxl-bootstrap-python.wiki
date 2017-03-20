@@ -21,7 +21,7 @@ listen for DXL events and/or register DXL services.
 | services | no | A comma delimited list of service names. For each service specified, a corresponding section must be defined within this configuration file (See "Services" below). |
 | installRequires | no | A comma delimited list of Python packages the application requires. These packages will be added to the appropriate files (setup.py, etc.) |
 
-[Application-Template#event-handler-section](foo bar)
+[sdf sdf](Application-Template#event-handler-section)
 
 ## Event Handler Section
 
