@@ -11,8 +11,8 @@ listen for DXL events and/or register DXL services.
 
 ## Application Section
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
+| Name | Required | Description |
+| -----|----------| ------------|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
