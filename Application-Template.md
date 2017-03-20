@@ -7,7 +7,7 @@ listen for DXL events and/or register DXL services.
 
 ## Example
 
-``
+````python
 ###############################################################################
 ## Application
 ###############################################################################
@@ -76,7 +76,7 @@ className=Service1Request1Callback
 # DXL requests are made in the callback (which could cause deadlock).
 # (optional, defaults to "yes")
 separateThread=yes
-``
+```
 
 ## Application Section
 
