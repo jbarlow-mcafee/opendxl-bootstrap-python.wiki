@@ -10,3 +10,6 @@ The arguments are detailed in the table below:
 | template-configuration-file | yes | The file used to specify the settings to use for the particular generation |
 | output-directory | no | The directory in which to output the generated project (directories and related files). If not specified, defaults to the current directory. |
 
+For example:
+
+`python -m dxlbootstrap application-template config/application-template.config myapp-output`
