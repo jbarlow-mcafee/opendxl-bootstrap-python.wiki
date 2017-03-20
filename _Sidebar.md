@@ -10,6 +10,7 @@
 **Templates**
 
 * [Application](Application-Template)
+  * [Configuration](Application-Template#configuration)
 
 **Documentation**
 
