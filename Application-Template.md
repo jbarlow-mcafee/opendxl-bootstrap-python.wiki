@@ -97,6 +97,10 @@ The section name must match the name of the request handler in the `requestHandl
 
 # Output
 
+The following file structure will be created in the specified output directory when the OpenDXL Bootstrap application is executed with the `application-template`.
+
+Each of these files and directories are described in detail below.
+
 ```
 <app-name>\
     __init__.py
