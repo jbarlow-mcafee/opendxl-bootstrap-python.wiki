@@ -76,7 +76,9 @@ className=Service1Request1Callback
 # DXL requests are made in the callback (which could cause deadlock).
 # (optional, defaults to "yes")
 separateThread=yes
+
 ```
+
 
 ## Application Section
 
