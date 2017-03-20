@@ -7,7 +7,7 @@ This template is typically used to accomplish the following:
   * Execute a set of orchestration steps in response to receiving particular DXL event messages
   * Expose a DXL service that responds to incoming DXL request messages (request/response)
 
-# Configuration
+# Configuration File
 
 ## Example
 
