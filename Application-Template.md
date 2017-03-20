@@ -4,7 +4,7 @@ The "Application" template generates an OpenDXL "application". An application ru
 listen for DXL events and/or register DXL services.
 
 This template is typically used to accomplish the following:
-  * Execute a set of orchestration steps in response to receiving a DXL event messages
+  * Execute a set of orchestration steps in response to receiving particular DXL event messages
   * Expose a DXL service that responds to incoming DXL request messages
 
 # Configuration
