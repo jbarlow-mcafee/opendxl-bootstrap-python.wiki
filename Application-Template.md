@@ -34,5 +34,5 @@ listen for DXL events and/or register DXL services.
 | Name | Required | Description |
 | -----|----------| ------------|
 | serviceType | yes | The "type" to associate with the service (a string used to uniquely identify the service type). Allows for multiple instances of the same service to be identified via their "type". |
-| requestHandlers | no | A comma delimited list of request handler names for the service. For each handler specified, a corresponding section must be defined within this configuration file. This section is optional (a service is not required to have request handlers). |
+| requestHandlers | no | A comma delimited list of request handler names for the service. For each handler specified, a corresponding section must be defined within this configuration file (See ["Request Handler" section](#request-handler-section) below). |
 
