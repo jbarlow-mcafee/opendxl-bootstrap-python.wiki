@@ -11,7 +11,7 @@ The name used to select the application template when invoking the OpenDXL Boots
 
 For example:
 
-`python -m dxlbootstrap application-template config/application-template.config myapp-output`
+  `python -m dxlbootstrap application-template config/application-template.config myapp-output`
 
 # Configuration File
 
