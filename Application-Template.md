@@ -14,5 +14,5 @@ listen for DXL events and/or register DXL services.
 | Name | Required | Description |
 | -----|----------| ------------|
 | name | yes | The name of the application (will be used for the Python package name) |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| fullName | yes | The full name of the application |
+| appClassName | yes | The name of the application class (Python class name) |
