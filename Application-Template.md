@@ -98,7 +98,7 @@ The section name must match the name of the request handler in the `requestHandl
 # Output
 
 ```
-<appname>\
+<app-name>\
     __init__.py
     __main__.py
     app.py
@@ -107,7 +107,7 @@ The section name must match the name of the request handler in the `requestHandl
 config\
     dxlclient.config
     logging.config
-    <appname>.config    
+    <app-name>.config    
 doc\
     sdk\
         README.html
