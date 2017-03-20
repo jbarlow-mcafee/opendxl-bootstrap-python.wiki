@@ -71,6 +71,10 @@ The section name must match the name of the service in the `services` property (
 
 ## Request Handler Section
 
+Each request handler specified in the `requestHandlers` property of the service section must have a section defined which contains details about the particular request handler.
+
+The section name must match the name of the request handler in the `requestHandlers` property (for example: `[service1requesthandler1]`).
+
 | Name | Required | Description |
 | -----|----------| ------------|
 | topic | yes | The DXL topic associated with the request handler |
