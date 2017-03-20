@@ -7,7 +7,11 @@
 * [Latest Release](https://github.com/opendxl/opendxl-bootstrap-python/releases/latest)
 * [[FAQ]]
 
+**Templates**
+
+* [[Application]]
+
 **Documentation**
 
-  * [Release Documentation](https://opendxl.github.io/opendxl-bootstrap-python/pydoc) 
+* [Release Documentation](https://opendxl.github.io/opendxl-bootstrap-python/pydoc) 
 
