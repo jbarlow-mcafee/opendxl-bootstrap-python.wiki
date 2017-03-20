@@ -34,6 +34,8 @@ separateThread=yes
 
 ## Application Section
 
+The `[Application]` section is used to specify information about the application that is going to be generated.
+
 | Name | Required | Description |
 | -----|----------| ------------|
 | name | yes | The name of the application (will be used for the Python package name) |
