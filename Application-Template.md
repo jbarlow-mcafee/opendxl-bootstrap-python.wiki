@@ -36,3 +36,10 @@ listen for DXL events and/or register DXL services.
 | serviceType | yes | The "type" to associate with the service (a string used to uniquely identify the service type). Allows for multiple instances of the same service to be identified via their "type". |
 | requestHandlers | no | A comma delimited list of request handler names for the service. For each handler specified, a corresponding section must be defined within this configuration file (See ["Request Handler" section](#request-handler-section) below). |
 
+## Request Handler Section
+
+| Name | Required | Description |
+| -----|----------| ------------|
+| topic | yes | The DXL topic associated with the request handler |
+| className | yes | The name for the request handler callback class (Python class name) |
+| separateThread | no | Whether the request handler should be invoked on a thread other than the incoming message thread. A separate thread must be used if synchronous DXL requests are made in the callback (which could cause deadlock). (defaults to "yes") |
