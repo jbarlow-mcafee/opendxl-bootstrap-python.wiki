@@ -50,7 +50,7 @@ The `[Application]` section is used to specify information about the application
 
 Each event handler specified in the `eventHandlers` property of the `[Application]` section must have a section defined which contains details about the particular event handler.
 
-The section name must match the name of the event handler in the `eventHandlers` property (for example: `eventhandler1`).
+The section name must match the name of the event handler in the `eventHandlers` property (for example: `[eventhandler1]`).
 
 | Name | Required | Description |
 | -----|----------| ------------|
