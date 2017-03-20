@@ -98,6 +98,12 @@ The section name must match the name of the request handler in the `requestHandl
 # Output
 
 ```
+<appname>\
+    __init__.py
+    __main__.py
+    app.py
+    events.py (if event handlers are defined in configuration)
+    requests.py (if request handlers are defined in configuration)
 config\
     dxlclient.config
     logging.config
@@ -108,7 +114,6 @@ doc\
         index.rst
         ...
     conf.py
-<appname>\
 sample\
     basic\
         basic_sample.py
