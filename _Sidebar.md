@@ -9,7 +9,7 @@
 
 **Running**
 
-  * [[Running Bootstrap]]
+  * [Running Bootstrap](Running-OpenDXL-Bootstrap)
 
 **Templates**
 
