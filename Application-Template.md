@@ -7,7 +7,15 @@ This template is typically used to accomplish the following:
   * Execute a set of orchestration steps in response to receiving particular DXL event messages
   * Expose a DXL service that responds to incoming DXL request messages (request/response)
 
+The name used to specify the application template when invoking the OpenDXL Bootstrap application is `application-template`.
+
+For example:
+
+
+
 # Configuration File
+
+The configuration file required to generate an "application" using the "application-template" is detailed in the 
 
 ## Example
 
