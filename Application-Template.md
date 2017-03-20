@@ -60,6 +60,10 @@ The section name must match the name of the event handler in the `eventHandlers`
 
 ## Service Section
 
+Each service specified in the `services` property of the `[Application]` section must have a section defined which contains details about the particular service.
+
+The section name must match the name of the service in the `services` property (for example: `[service1]`).
+
 | Name | Required | Description |
 | -----|----------| ------------|
 | serviceType | yes | The "type" to associate with the service (a string used to uniquely identify the service type). Allows for multiple instances of the same service to be identified via their "type". |
