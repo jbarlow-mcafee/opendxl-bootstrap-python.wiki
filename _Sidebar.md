@@ -9,7 +9,7 @@
 
 **Running**
 
-  * [Running Bootstrap](RunningBootstrap)
+  * [[Running Bootstrap]]
 
 **Templates**
 
