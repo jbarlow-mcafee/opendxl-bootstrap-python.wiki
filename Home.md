@@ -1,6 +1,6 @@
 # OpenDXL Bootstrap Application
 
-See the navigation bar on the right for an overview of the DXL Bootstrap Application, installation information, and usage examples.
+See the navigation bar on the right for an overview of the OpenDXL Bootstrap Application, installation information, and usage examples.
 
 ## Overview
 
