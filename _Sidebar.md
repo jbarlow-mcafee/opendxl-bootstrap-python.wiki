@@ -7,7 +7,7 @@
 * [Latest Release](https://github.com/opendxl/opendxl-bootstrap-python/releases/latest)
 * [[FAQ]]
 
-**Running Bootstrap Application**
+**Running**
 
   * [Running Bootstrap](RunningBootstrap)
 
