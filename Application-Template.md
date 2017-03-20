@@ -48,7 +48,7 @@ The `[Application]` section is used to specify information about the application
 
 ## Event Handler Section
 
-Each event handler specified in the `eventHandlers` property of the [Application] section must have a section defined which contains details about the particular event handler.
+Each event handler specified in the `eventHandlers` property of the `[Application]` section must have a section defined which contains details about the particular event handler.
 
 The section name must match the name of the ePO in the epoNames property (for example: [epo1]).
 
