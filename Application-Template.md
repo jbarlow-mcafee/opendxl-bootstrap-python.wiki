@@ -7,7 +7,7 @@ listen for DXL events and/or register DXL services.
 
 ## Example
 
-```python
+```
 
 [Application]
 name=myapp
