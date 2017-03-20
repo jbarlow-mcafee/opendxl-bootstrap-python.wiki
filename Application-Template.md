@@ -98,10 +98,13 @@ The section name must match the name of the request handler in the `requestHandl
 # Output
 
 ```
-config
-doc
-<appfiles>
-sample
+config\
+    dxlclient.config
+    logging.config
+    <appname>.config    
+doc\
+<appname>\
+sample\
 dist.py
 Dockerfile
 LICENSE
