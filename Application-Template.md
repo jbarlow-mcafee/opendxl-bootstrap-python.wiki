@@ -18,10 +18,18 @@ listen for DXL events and/or register DXL services.
 | appClassName | yes | The name of the application class (Python class name) |
 | copyright | no | Copyright information for the application |
 | eventHandlers | no | A comma delimited list of event handler names. For each handler specified, a corresponding section must be defined within this configuration file (See ["Event Handler" section](#event-handler-section) below). |
-| services | no | A comma delimited list of service names. For each service specified, a corresponding section must be defined within this configuration file (See "Services" below). |
+| services | no | A comma delimited list of service names. For each service specified, a corresponding section must be defined within this configuration file (See ["Service" section](#service-section) below). |
 | installRequires | no | A comma delimited list of Python packages the application requires. These packages will be added to the appropriate files (setup.py, etc.) |
 
 ## Event Handler Section
+
+| Name | Required | Description |
+| -----|----------| ------------|
+| topic | yes | The DXL topic associated with the event handler |
+| className | yes | The name for the event handler callback class (Python class name) |
+| separateThread | no | Whether the event handler should be invoked on a thread other than the incoming message thread. A separate thread must be used if synchronous DXL requests are made in the callback (which could cause deadlock). (defaults to "yes") |
+
+## Service Section
 
 | Name | Required | Description |
 | -----|----------| ------------|
