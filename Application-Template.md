@@ -97,4 +97,16 @@ The section name must match the name of the request handler in the `requestHandl
 
 # Output
 
-TODO
+```
+config
+doc
+<appfiles>
+sample
+dist.py
+Dockerfile
+LICENSE
+MANIFEST.in
+README
+README.md
+setup.py
+```
