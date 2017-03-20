@@ -15,7 +15,7 @@ For example:
 
 # Configuration File
 
-The configuration file required to generate an "application" using the "application-template" is detailed in the 
+The configuration file required to generate an "application" using the "application-template" is detailed below. 
 
 ## Example
 
