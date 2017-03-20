@@ -15,7 +15,7 @@
 
 * [Application](Application-Template)
   * [Configuration File](Application-Template#configuration-file)
-  * [Generation Output](Application-Template#generation-output)
+  * [Output](Application-Template#output)
 
 **Documentation**
 
