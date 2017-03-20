@@ -103,8 +103,17 @@ config\
     logging.config
     <appname>.config    
 doc\
+    sdk\
+        README.html
+        index.rst
+        ...
+    conf.py
 <appname>\
 sample\
+    basic\
+        basic_sample.py
+    common.py
+    dxlclient.config    
 dist.py
 Dockerfile
 LICENSE
