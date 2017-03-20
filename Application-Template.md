@@ -95,6 +95,6 @@ The section name must match the name of the request handler in the `requestHandl
 | className | yes | The name for the request handler callback class (Python class name) |
 | separateThread | no | Whether the request handler should be invoked on a thread other than the incoming message thread. A separate thread must be used if synchronous DXL requests are made in the callback (which could cause deadlock). (defaults to "yes") |
 
-# Generation Output
+# Output
 
 TODO
