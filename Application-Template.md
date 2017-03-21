@@ -43,7 +43,7 @@ requestHandlers=service1requesthandler1
 [service1requesthandler1]
 topic=/mycompany/service/myservice/request1
 className=Service1Request1Callback
-separateThread=yes
+;separateThread=yes
 ```
 
 ## Application Section
