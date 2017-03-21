@@ -109,9 +109,9 @@ Each of these files and directories are described in detail below.
     events.py (if event handlers are defined in configuration)
     requests.py (if request handlers are defined in configuration)
 config\
+    <app-name>.config    
     dxlclient.config
     logging.config
-    <app-name>.config    
 doc\
     sdk\
         README.html
