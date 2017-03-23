@@ -1,0 +1,133 @@
+# Overview
+
+The "Application" template generates an OpenDXL "application". An application runs persistently and can
+listen for DXL events and/or register DXL services.
+
+This template is typically used to accomplish the following:
+  * Execute a set of orchestration steps in response to receiving particular DXL event messages
+  * Expose a DXL service that responds to incoming DXL request messages (request/response)
+
+The name used to select the application template when invoking the OpenDXL Bootstrap application is `application-template`.
+
+For example:
+
+`python -m dxlbootstrap application-template config/application-template.config myapp-output`
+
+# Configuration File
+
+The configuration file required to generate an "application" using the `application-template` is detailed below. 
+
+## Example
+
+The following is an example of a valid `application-template` configuration file.
+
+```
+[Application]
+name=myapp
+fullName=My DXL Application
+appClassName=MyDxlApplication
+copyright=Copyright 2017
+eventHandlers=eventhandler1
+services=service1
+;installRequires=
+
+[eventhandler1]
+topic=/some/dxl/topic
+className=Event1Callback
+;separateThread=yes
+
+[service1]
+serviceType=/mycompany/service/myservice
+requestHandlers=service1requesthandler1
+
+[service1requesthandler1]
+topic=/mycompany/service/myservice/request1
+className=Service1Request1Callback
+;separateThread=yes
+```
+
+## Application Section
+
+The `[Application]` section is used to specify information about the application that is going to be generated.
+
+| Name | Required | Description |
+| -----|----------| ------------|
+| name | yes | The name of the application (will be used for the Python package name) |
+| fullName | yes | The full name of the application |
+| appClassName | yes | The name of the application class (Python class name) |
+| copyright | no | Copyright information for the application |
+| eventHandlers | no | A comma delimited list of event handler names. For each handler specified, a corresponding section must be defined within this configuration file (See ["Event Handler" section](#event-handler-section) below). |
+| services | no | A comma delimited list of service names. For each service specified, a corresponding section must be defined within this configuration file (See ["Service" section](#service-section) below). |
+| installRequires | no | A comma delimited list of Python packages the application requires. These packages will be added to the appropriate files (setup.py, etc.) |
+
+## Event Handler Section
+
+Each event handler specified in the `eventHandlers` property of the `[Application]` section must have a section defined which contains details about the particular event handler.
+
+The section name must match the name of the event handler in the `eventHandlers` property (for example: `[eventhandler1]`).
+
+| Name | Required | Description |
+| -----|----------| ------------|
+| topic | yes | The DXL topic associated with the event handler |
+| className | yes | The name for the event handler callback class (Python class name) |
+| separateThread | no | Whether the event handler should be invoked on a thread other than the incoming message thread. A separate thread must be used if synchronous DXL requests are made in the callback (which could cause deadlock). (defaults to "yes") |
+
+## Service Section
+
+Each service specified in the `services` property of the `[Application]` section must have a section defined which contains details about the particular service.
+
+The section name must match the name of the service in the `services` property (for example: `[service1]`).
+
+| Name | Required | Description |
+| -----|----------| ------------|
+| serviceType | yes | The "type" to associate with the service (a string used to uniquely identify the service type). Allows for multiple instances of the same service to be identified via their "type". |
+| requestHandlers | no | A comma delimited list of request handler names for the service. For each handler specified, a corresponding section must be defined within this configuration file (See ["Request Handler" section](#request-handler-section) below). |
+
+## Request Handler Section
+
+Each request handler specified in the `requestHandlers` property of the service section must have a section defined which contains details about the particular request handler.
+
+The section name must match the name of the request handler in the `requestHandlers` property (for example: `[service1requesthandler1]`).
+
+| Name | Required | Description |
+| -----|----------| ------------|
+| topic | yes | The DXL topic associated with the request handler |
+| className | yes | The name for the request handler callback class (Python class name) |
+| separateThread | no | Whether the request handler should be invoked on a thread other than the incoming message thread. A separate thread must be used if synchronous DXL requests are made in the callback (which could cause deadlock). (defaults to "yes") |
+
+# Output
+
+The following file structure will be created in the specified output directory when the OpenDXL Bootstrap application is executed with the `application-template`.
+
+Each of these files and directories are described in detail below.
+
+```
+<app-name>\
+    __init__.py
+    __main__.py
+    app.py
+    eventhandlers.py (if event handlers are defined in configuration)
+    requesthandlers.py (if request handlers are defined in configuration)
+config\
+    <app-name>.config    
+    dxlclient.config
+    logging.config
+doc\
+    sdk\
+        README.html
+        index.rst
+        ...
+    conf.py
+sample\
+    basic\
+        basic_sample.py
+    common.py
+    dxlclient.config    
+dist.py
+Dockerfile
+LICENSE
+MANIFEST.in
+README
+README.md
+setup.py
+```
