@@ -42,6 +42,7 @@ The `[Client]` section is used to specify information about the client that is g
 | clientClassName | yes | The name of the client class (Python class name) |
 | copyright | no | Copyright information for the client |
 | installRequires | no | A comma delimited list of Python packages the client requires. These packages will be added to the appropriate files (setup.py, etc.) |
+| includeExampleMethod | no | Whether to include an example method in the client class that demonstrates wrapping a DXL service invocation. (defaults to "yes") |
 
 # Output
 
