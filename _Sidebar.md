@@ -17,6 +17,10 @@
   * [Configuration File](Application-Template#configuration-file)
   * [Output](Application-Template#output)
 
+* [Client](Client-Template)
+  * [Configuration File](Client-Template#configuration-file)
+  * [Output](Client-Template#output)
+
 **Documentation**
 
 * [Release Documentation](https://opendxl.github.io/opendxl-bootstrap-python/pydoc) 
