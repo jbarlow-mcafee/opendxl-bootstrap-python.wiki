@@ -7,11 +7,11 @@ This template is typically used to accomplish the following:
   * Execute a set of orchestration steps in response to receiving particular DXL event messages
   * Expose a DXL service that responds to incoming DXL request messages (request/response)
 
-The name used to select the application template when invoking the OpenDXL Bootstrap application is `application-template`.
+The name used to select the client template when invoking the OpenDXL Bootstrap application is `client-template`.
 
 For example:
 
-`python -m dxlbootstrap application-template config/application-template.config myapp-output`
+`python -m dxlbootstrap client-template config/client-template.config myclient-output`
 
 # Configuration File
 
