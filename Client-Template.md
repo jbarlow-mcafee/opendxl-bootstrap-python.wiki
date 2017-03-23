@@ -1,7 +1,6 @@
 # Overview
 
-The "Application" template generates an OpenDXL "application". An application runs persistently and can
-listen for DXL events and/or register DXL services.
+The "Client" template generates an OpenDXL "client wrapper". The purpose of a client wrapper is to allow users to access the DXL services and events without having to focus on lower-level details such as message topics, message formats, etc.
 
 This template is typically used to accomplish the following:
   * Execute a set of orchestration steps in response to receiving particular DXL event messages
