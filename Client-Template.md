@@ -45,7 +45,7 @@ The `[Client]` section is used to specify information about the client that is g
 
 # Output
 
-The following file structure will be created in the specified output directory when the OpenDXL Bootstrap application is executed with the `application-template`.
+The following file structure will be created in the specified output directory when the OpenDXL Bootstrap application is executed with the `client-template`.
 
 Each of these files and directories are described in detail below.
 
