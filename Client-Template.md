@@ -50,16 +50,9 @@ The following file structure will be created in the specified output directory w
 Each of these files and directories are described in detail below.
 
 ```
-<app-name>\
+<client-name>\
     __init__.py
-    __main__.py
-    app.py
-    eventhandlers.py (if event handlers are defined in configuration)
-    requesthandlers.py (if request handlers are defined in configuration)
-config\
-    <app-name>.config    
-    dxlclient.config
-    logging.config
+    client.py
 doc\
     sdk\
         README.html
@@ -72,7 +65,6 @@ sample\
     common.py
     dxlclient.config    
 dist.py
-Dockerfile
 LICENSE
 MANIFEST.in
 README
