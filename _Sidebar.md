@@ -21,7 +21,8 @@
   * [Output](Client-Template#output)
 
 **Tutorial**
-  * TODO
+* TODO
+
 **Documentation**
 
 * [Release Documentation](https://opendxl.github.io/opendxl-bootstrap-python/pydoc) 
