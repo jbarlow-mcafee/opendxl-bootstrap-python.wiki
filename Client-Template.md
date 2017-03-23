@@ -22,28 +22,13 @@ The configuration file required to generate an "application" using the `applicat
 The following is an example of a valid `application-template` configuration file.
 
 ```
-[Application]
-name=myapp
-fullName=My DXL Application
-appClassName=MyDxlApplication
+[Client]
+name=myclient
+fullName=My DXL Client
+clientClassName=MyClient
 copyright=Copyright 2017
-eventHandlers=eventhandler1
-services=service1
 ;installRequires=
-
-[eventhandler1]
-topic=/some/dxl/topic
-className=Event1Callback
-;separateThread=yes
-
-[service1]
-serviceType=/mycompany/service/myservice
-requestHandlers=service1requesthandler1
-
-[service1requesthandler1]
-topic=/mycompany/service/myservice/request1
-className=Service1Request1Callback
-;separateThread=yes
+;includeExampleMethod=yes
 ```
 
 ## Application Section
