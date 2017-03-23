@@ -106,8 +106,8 @@ Each of these files and directories are described in detail below.
     __init__.py
     __main__.py
     app.py
-    events.py (if event handlers are defined in configuration)
-    requests.py (if request handlers are defined in configuration)
+    eventhandlers.py (if event handlers are defined in configuration)
+    requesthandlers.py (if request handlers are defined in configuration)
 config\
     <app-name>.config    
     dxlclient.config
