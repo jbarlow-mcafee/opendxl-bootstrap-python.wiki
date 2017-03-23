@@ -2,9 +2,9 @@
 
 The "Client" template generates an OpenDXL "client wrapper". The purpose of a client wrapper is to allow users to access the features of a DXL fabric (services and events) without having to focus on lower-level details such as message topics, message formats, etc.
 
-This template is typically used to accomplish the following:
-  * Execute a set of orchestration steps in response to receiving particular DXL event messages
-  * Expose a DXL service that responds to incoming DXL request messages (request/response)
+Examples of existing client wrappers include:
+  * [McAfee Threat Intelligence Exchange (TIE) DXL Python Client Library](https://github.com/opendxl/opendxl-tie-client-python)
+  * [McAfee Active Response (MAR) DXL Python Client Library](https://github.com/opendxl/opendxl-mar-client-python)
 
 The name used to select the client template when invoking the OpenDXL Bootstrap application is `client-template`.
 
