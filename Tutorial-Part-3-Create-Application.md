@@ -150,4 +150,4 @@ The changes above achieve the following:
   * ``format`` : A format for the response. Supported values are: ``json``, ``csv``, and ``xml``.
 * Place the response from the web service into the DXL response message's payload.
 
-### Run the application
+## Run Application
