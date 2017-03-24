@@ -129,9 +129,13 @@ MessageUtils.encode_payload(res, "geolocation_service_hostlookup response payloa
 To the following:
 
 ```python
-# Invoke HTTP service
+# Read DXL request payload into Python dictionary
 request_dict = MessageUtils.json_payload_to_dict(request)
+
+# Invoke Geolocation web service
 http_res = requests.get("http://geoip.opendxl.io/{0}/{1}".format(
     request_dict["format"], request_dict["host"]))
+
+# Add web service response to DXL response payload
 MessageUtils.encode_payload(res, http_res.content)
 ```
