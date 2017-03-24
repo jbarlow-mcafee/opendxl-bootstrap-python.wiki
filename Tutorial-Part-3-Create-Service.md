@@ -12,7 +12,7 @@ Change to the newly created directory:
 
 ## Generate Application
 
-In this step the application will be generated with OpenDXL Bootstrap.
+In this step the application will be generated via the OpenDXL Bootstrap application template (`application-template`).
 
 The Bootstrap application requires a configuration file that defines the properties of the application that is going to be generated. The 
 
