@@ -197,8 +197,6 @@ Change the following code in the sample:
 
 ```python
 # Send request that will trigger request callback 'geolocation_service_hostlookup'
-request_topic = "/mycompany/service/geolocation/host_lookup"
-req = Request(request_topic)
 MessageUtils.encode_payload(req, "geolocation_service_hostlookup request payload")
 ```
 
