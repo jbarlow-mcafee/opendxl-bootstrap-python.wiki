@@ -1,1 +1,1 @@
-s
+This step walks through the creation of an OpenDXL _application_ that exposes a single DXL service to the DXL fabric.
