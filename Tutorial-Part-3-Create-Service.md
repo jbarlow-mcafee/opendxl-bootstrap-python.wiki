@@ -49,3 +49,5 @@ At this point the contents of the `opendxl-geolocation` directory should appear 
 ```
 application-template.config
 ```
+
+### Run Bootstrap
