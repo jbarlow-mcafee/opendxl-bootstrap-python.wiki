@@ -40,4 +40,5 @@ In this particular case, a single DXL service (`geolocation_service`) is defined
 
 Is is also worth noting that the `installRequires` property has been defined to have a value of `requests`. This indicates that this application has a dependency on the [Requests](http://docs.python-requests.org/en/master/) Python library (as part of the generation process this dependency will be listed in `setup.py`)
 
+## Create application-template.config File
 
