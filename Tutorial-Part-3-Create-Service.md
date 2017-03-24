@@ -38,6 +38,6 @@ For complete details about the `application-template` configuration file and its
 
 In this particular case, a single DXL service (`geolocation_service`) is defined that has a single request handler (`geolocation_service_hostlookup`). The topic associated with the request handler is defined as `/mycompany/service/geolocation/host_lookup`. The callback class, `GeolocationHostLookupRequestCallback` will be invoked each time an incoming DXL request is received by the service on the host lookup topic.
 
-Is is also worth noting that the `installRequires` property has been defined to have a value of `requests`. This indicates that this application has a dependency on the [Requests](http://docs.python-requests.org/en/master/) Python library.
+Is is also worth noting that the `installRequires` property has been defined to have a value of `requests`. This indicates that this application has a dependency on the [Requests](http://docs.python-requests.org/en/master/) Python library (as part of the generation process this dependency will be placed in `setup.py`)
 
 
