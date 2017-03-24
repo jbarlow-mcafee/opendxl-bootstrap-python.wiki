@@ -143,7 +143,8 @@ MessageUtils.encode_payload(res, http_res.content)
 The changes above achieve the following:
 
 * The payload of the DXL request (which is expected to be in JSON format) is parsed and converted to a Python dictionary (``dict``).
-* The web service hosted at `geoloc.opendxl.io` is invoked with two parameters that are retrieved from the Python dictionary (from the request). The parameters are as follows:
+* The web service hosted at `geoloc.opendxl.io` is invoked with two parameters that are retrieved from the Python dictionary (from the request). 
+  The parameters are as follows:
   * ``host`` : A host name or IP address to retrieve Geolocation information for.
   * ``format`` : A format for the response. Supported values are: ``json``, ``csv``, and ``xml``.
 * sdf
