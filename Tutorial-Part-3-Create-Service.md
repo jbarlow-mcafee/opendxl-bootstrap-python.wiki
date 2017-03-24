@@ -34,4 +34,6 @@ topic=/mycompany/service/geolocation/host_lookup
 className=GeolocationHostLookupRequestCallback
 ```
 
+For complete details about the `application-template` configuration file refer to [this](https://github.com/opendxl/opendxl-bootstrap-python/wiki/Application-Template#configuration-file) page.
+
 
