@@ -140,7 +140,7 @@ http_res = requests.get("http://geoloc.opendxl.io/{0}/{1}".format(
 MessageUtils.encode_payload(res, http_res.content)
 ```
 
-The changes above do the following:
+The changes above achieve the following:
 
 * The payload of the DXL request (which is expected to be in JSON format) is parsed and converted to a Python dictionary (``dict``).
 * The web service hosted at `geoloc.opendxl.io` is invoked with two parameters that are read from the Python dictionary from the request.
