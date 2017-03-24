@@ -175,12 +175,12 @@ To start the application, execute the following command from within the applicat
 The output should appear similar to the following:
 
 ```
-2017-03-24 15:40:39,782 dxlbootstrap.app INFO     Running application ...
-2017-03-24 15:40:39,782 geolocation.app INFO     On 'run' callback.
-2017-03-24 15:40:39,782 geolocation.app INFO     On 'load configuration' callback.
-2017-03-24 15:40:39,785 dxlbootstrap.app INFO     Incoming message configuration: queueSize=1000, threadCount=10
-2017-03-24 15:40:39,785 dxlbootstrap.app INFO     Message callback configuration: queueSize=1000, threadCount=10
-2017-03-24 15:40:39,813 dxlbootstrap.app INFO     Attempting to connect to DXL fabric ...
-2017-03-24 15:40:43,477 dxlbootstrap.app INFO     Connected to DXL fabric.
-2017-03-24 15:40:43,487 geolocation.app INFO     On 'DXL connect' callback.
+Running application ...
+On 'run' callback.
+On 'load configuration' callback.
+Incoming message configuration: queueSize=1000, threadCount=10
+Message callback configuration: queueSize=1000, threadCount=10
+Attempting to connect to DXL fabric ...
+Connected to DXL fabric.
+On 'DXL connect' callback.
 ```
