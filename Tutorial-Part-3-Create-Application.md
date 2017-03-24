@@ -203,5 +203,6 @@ MessageUtils.encode_payload(req, "geolocation_service_hostlookup request payload
 To the following:
 
 ```python
-sdf
+req_dict = {"format": "xml", "host": "mcafee.com"}
+MessageUtils.dict_to_json_payload(req, req_dict)
 ```
