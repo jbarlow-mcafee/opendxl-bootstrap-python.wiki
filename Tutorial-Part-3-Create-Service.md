@@ -66,3 +66,5 @@ opendxl-geolocation\
     app\
     application-template.config
 ```
+
+## Edit Application
