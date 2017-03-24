@@ -146,6 +146,6 @@ The changes above achieve the following:
 * The web service hosted at `geoloc.opendxl.io` is invoked with two parameters that are retrieved from the Python dictionary (from the request). 
 
   The parameters are as follows:
-  * ``host`` : A host name or IP address to retrieve Geolocation information for.
+  * ``host`` : A host name or IP address for which to retrieve Geolocation information.
   * ``format`` : A format for the response. Supported values are: ``json``, ``csv``, and ``xml``.
 * sdf
