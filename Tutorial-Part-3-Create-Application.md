@@ -157,3 +157,5 @@ In this step, the Geolocation application will be started. Once started, the app
 ### Populate DXL client configuration file
 
 Prior to running the application, the `dxlclient.config` file located in the `config` directory of the application must be modified to include the information necessary to connect to the DXL fabric.
+
+The steps to populate this configuration file are the same as those documented in the OpenDXL Python SDK, see the OpenDXL Python SDK Samples Configuration page for more information.
