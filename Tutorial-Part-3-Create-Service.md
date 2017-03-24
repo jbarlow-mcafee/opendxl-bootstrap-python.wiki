@@ -4,11 +4,11 @@ This step walks through the creation of an OpenDXL _application_ that exposes a 
 
 The first step is to create a directory that will be used as a workspace throughout the rest of this tutorial.
 
-`mkdir opendxl-geoip`
+`mkdir opendxl-geolocation`
 
 Change to the newly created directory:
 
-`cd opendxl-geoip`
+`cd opendxl-geolocation`
 
 ## Generate Application
 
@@ -42,9 +42,9 @@ Is is also worth noting that the `installRequires` property has been defined to 
 
 ### Create application-template.config File
 
-Create a file in the `opendxl-geoip` directory named `application-template.config`. Paste the contents of the configuration listed above into this file and save it.
+Create a file in the `opendxl-geolocation` directory named `application-template.config`. Paste the contents of the configuration listed above into this file and save it.
 
-At this point the contents of the `opendxl-geoip` directoy should appear as follows:
+At this point the contents of the `opendxl-geolocation` directory should appear as follows:
 
 ```
 application-template.config
