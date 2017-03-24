@@ -93,3 +93,5 @@ opendxl-geolocation\
         sample\
         setup.py
 ```
+
+The `geolocation` directory contains the Python code for the generated application.
