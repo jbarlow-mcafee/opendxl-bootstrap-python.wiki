@@ -187,5 +187,5 @@ On 'DXL connect' callback.
 
 ## Modify Sample
 
-In this step the Geolocation functionality will be integrated into the basic sample that is part of the generated application.
+In this step the Geolocation functionality will be integrated into the `basic sample` that is a part of the generated application.
 
