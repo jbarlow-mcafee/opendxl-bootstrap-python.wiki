@@ -72,3 +72,7 @@ opendxl-geolocation\
 In this step the Geolocation functionality will be integrated into the generated application.
 
 ### Change to the application directory
+
+At this point change to the application directory:
+
+`cd app`
