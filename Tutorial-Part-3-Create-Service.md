@@ -53,7 +53,7 @@ opendxl-geolocation\
 
 ### Run Bootstrap
 
-At this point the OpenDXL Bootstrap application will be executed which will result in the Geolocation application being created. 
+At this point the OpenDXL Bootstrap application will be executed resulting in the Geolocation application being created. 
 
 To generate the application, perform the following command from the `opendxl-geolocation` directory.
 
