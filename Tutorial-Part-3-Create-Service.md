@@ -43,3 +43,9 @@ Is is also worth noting that the `installRequires` property has been defined to 
 ### Create application-template.config File
 
 Create a file in the `opendxl-geoip` directory named `application-template.config`. Paste the contents of the configuration listed above into this file and save it.
+
+At this point the contents of the `opendxl-geoip` directoy should appear as follows:
+
+```
+application-template.config
+```
