@@ -139,3 +139,9 @@ http_res = requests.get("http://geoloc.opendxl.io/{0}/{1}".format(
 # Add web service response to DXL response payload
 MessageUtils.encode_payload(res, http_res.content)
 ```
+
+The changes above do the following:
+
+* df
+* sdf
+* sdf
