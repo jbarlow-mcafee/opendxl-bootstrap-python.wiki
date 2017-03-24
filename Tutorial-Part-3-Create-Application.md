@@ -149,3 +149,5 @@ The changes above achieve the following:
   * ``host`` : A host name or IP address for which to retrieve Geolocation information.
   * ``format`` : A format for the response. Supported values are: ``json``, ``csv``, and ``xml``.
 * Place the response from the web service into the DXL response message's payload.
+
+### Run the generated application
