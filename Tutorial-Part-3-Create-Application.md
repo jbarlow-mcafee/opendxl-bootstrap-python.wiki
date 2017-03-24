@@ -206,6 +206,6 @@ To the following:
 # Create dictionary with host to lookup and response format 
 req_dict = {"format": "json", "host": "mcafee.com"}
 
-# Convert Python dictionary to JSON and set as DXL request payload
+# Convert dictionary to JSON and set as DXL request payload
 MessageUtils.dict_to_json_payload(req, req_dict)
 ```
