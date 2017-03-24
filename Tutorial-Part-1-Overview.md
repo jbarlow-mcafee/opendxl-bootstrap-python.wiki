@@ -4,6 +4,4 @@ The DXL service created in this tutorial allows for DXL clients to query [Geoloc
 
 [Continue to next step, Installation](Tutorial-Part-1-Overview)
 
-> The source code for the Web Service used in this tutorial can be found in the following GitHub repsitory:
->
-> https://github.com/fiorix/freegeoip
+> The source code for the Web Service used in this tutorial can be found in the [FreeGeoIp](https://github.com/fiorix/freegeoip) GitHub repsitory.
