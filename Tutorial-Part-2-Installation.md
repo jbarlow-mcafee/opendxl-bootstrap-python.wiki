@@ -1,4 +1,4 @@
-The following steps walk through installing the OpenDXL Bootstrap application.
+This step walks through the installation of the OpenDXL Bootstrap application.
 
 1. Ensure the OpenDXL Bootstrap application [prerequisites](Prerequisites) have been met.
 1. Download the [latest release](https://github.com/opendxl/opendxl-bootstrap-python/releases/latest) of the OpenDXL Bootstrap application (dxlbootstrap-python-dist-\<version\>.zip).
