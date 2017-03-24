@@ -155,3 +155,5 @@ The changes above achieve the following:
 In this step, the Geolocation application will be started. Once started, the application will run forever, waiting for incoming geolocation lookup requests via the DXL fabric.
 
 ### Edit DXL client configuration file
+
+Prior to running the application, the `dxlclient.config` file located in the `config` directory of the application must be modified to include the information necessary to connect to the DXL fabric.
