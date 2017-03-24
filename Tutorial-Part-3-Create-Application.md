@@ -162,3 +162,6 @@ The steps to populate this configuration file are the same as those documented i
 
 ### Install Requests library
 
+Since the application requires the [Requests](http://docs.python-requests.org/en/master/) library, it must be installed. Run the following command to ensure the Requests library is available.
+
+
