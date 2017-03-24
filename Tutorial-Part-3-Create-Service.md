@@ -9,3 +9,5 @@ The first step is to create a directory that will be used as a workspace through
 Change to the newly created directory:
 
 `cd opendxl-geoip`
+
+### Generate Application
