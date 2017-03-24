@@ -168,7 +168,7 @@ Since the application requires the [Requests](http://docs.python-requests.org/en
 
 ### Start application
 
-To start the application, execute the following command from within the application directory:
+To start the application, execute the following command from within the application directory (opendxl-geolocation\app):
 
 `python -m geolocation config`
 
