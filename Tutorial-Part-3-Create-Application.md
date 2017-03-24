@@ -121,7 +121,7 @@ from dxlclient.callbacks import RequestCallback
 
 Change the following code in the `on_request` handler method from:
 
-```
+```python
 # Set payload
 MessageUtils.encode_payload(res, "geolocation_service_hostlookup response payload")
 ```
