@@ -101,3 +101,5 @@ The `geolocation` directory contains the Python code for the generated applicati
 In this step the request handler callback (`GeolocationHostLookupRequestCallback`) will be modified to delegate requests to the Geolocation web service.
 
 ### Edit request handlers Python file
+
+Open the file `requesthandler.py` within the `geolocation` directory for editing.
