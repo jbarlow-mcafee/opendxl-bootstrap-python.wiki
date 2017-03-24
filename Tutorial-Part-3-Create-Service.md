@@ -12,3 +12,4 @@ Change to the newly created directory:
 
 ### Generate Application
 
+In this step the application will be generated utilizing OpenDXL Bootstrap.
