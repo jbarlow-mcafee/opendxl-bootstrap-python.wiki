@@ -102,4 +102,4 @@ In this step the request handler callback (`GeolocationHostLookupRequestCallback
 
 ### Edit request handlers Python file
 
-Open the file `requesthandler.py` within the `geolocation` directory for editing. This file contains all of the request handlers that were generated for the application. In this particular case there is only one request handler.
+Open the `requesthandler.py` file within the `geolocation` directory for editing. This file contains all of the request handlers that were generated for the application. In this particular case there is only one request handler (`GeolocationHostLookupRequestCallback`).
