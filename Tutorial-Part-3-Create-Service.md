@@ -5,3 +5,7 @@ This step walks through the creation of an OpenDXL _application_ that exposes a 
 The first step is to create a directory that will be used as a workspace throughout the rest of this tutorial.
 
 `mkdir opendxl-geoip`
+
+Switch to the newly created directory
+
+`cd opendxl-geoip`
