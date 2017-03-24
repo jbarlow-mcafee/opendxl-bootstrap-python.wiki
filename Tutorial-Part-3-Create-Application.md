@@ -148,4 +148,4 @@ The changes above achieve the following:
   The parameters are as follows:
   * ``host`` : A host name or IP address for which to retrieve Geolocation information.
   * ``format`` : A format for the response. Supported values are: ``json``, ``csv``, and ``xml``.
-* sdf
+* Add the response from the web service into the DXL response message payload.
