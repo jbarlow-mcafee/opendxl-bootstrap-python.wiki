@@ -97,3 +97,5 @@ opendxl-geolocation\
 The `geolocation` directory contains the Python code for the generated application.
 
 ### Modify Request Handler callback
+
+At this point the request handler callback (`GeolocationHostLookupRequestCallback`) will be modified to delegate requests to the Geolocation web service.
