@@ -190,3 +190,5 @@ On 'DXL connect' callback.
 In this step the Geolocation functionality will be integrated into the _basic sample_ that is included with the generated application.
 
 ### Edit Basic Sample file
+
+Open the `basic_sample.py` file within the `sample\basic` directory for editing.
