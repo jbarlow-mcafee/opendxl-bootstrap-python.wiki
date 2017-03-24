@@ -1,5 +1,5 @@
-The following steps walk through installing the OpenDXL Bootstrap Application.
+The following steps walk through installing the OpenDXL Bootstrap application.
 
 ### Download Release
 
-The latest release of the OpenDXL Bootstrap Application is available via 
+The first step is to download the [Latest Release]() of the OpenDXL Bootstrap application.
