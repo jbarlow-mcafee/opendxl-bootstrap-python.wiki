@@ -184,3 +184,8 @@ Attempting to connect to DXL fabric ...
 Connected to DXL fabric.
 On 'DXL connect' callback.
 ```
+
+## Modify Sample
+
+In this step the Geolocation functionality will be integrated into the basic sample that is part of the generated application.
+
