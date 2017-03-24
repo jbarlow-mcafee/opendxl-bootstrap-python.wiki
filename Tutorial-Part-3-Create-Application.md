@@ -142,6 +142,6 @@ MessageUtils.encode_payload(res, http_res.content)
 
 The changes above do the following:
 
-* The payload of the DXL request (which is expected to be in JSON format) is read and converted to a Python dictionary (``dict``).
+* The payload of the DXL request (which is expected to be in JSON format) is parsed and converted to a Python dictionary (``dict``).
 * sdf
 * sdf
