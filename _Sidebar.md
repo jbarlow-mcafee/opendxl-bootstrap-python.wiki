@@ -21,8 +21,7 @@
   * [Output](Client-Template#output)
 
 **Tutorial**
-  * [[OpenDXL Bootstrap Tutorial Part 1 - Overview]]
-  * [Part 1 - Overview](Bootstrap Tutorial Overview)
+  * [Part 1 - Overview](OpenDXL Bootstrap Tutorial Part 1 - Overview)
   * [Part 2 - Installation](Bootstrap Tutorial Installation)
 
 **Documentation**
