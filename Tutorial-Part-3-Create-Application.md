@@ -203,9 +203,9 @@ MessageUtils.encode_payload(req, "geolocation_service_hostlookup request payload
 To the following:
 
 ```python
-# Create dictionary containing the host to lookup and the response format 
+# Create dictionary with host to lookup and response format 
 req_dict = {"format": "json", "host": "mcafee.com"}
 
-# Convert the Python dictionary to JSON and set as DXL request payload
+# Convert Python dictionary to JSON and set as DXL request payload
 MessageUtils.dict_to_json_payload(req, req_dict)
 ```
