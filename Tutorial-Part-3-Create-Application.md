@@ -127,3 +127,11 @@ MessageUtils.encode_payload(res, "geolocation_service_hostlookup response payloa
 ```
 
 To the following:
+
+```python
+# Invoke HTTP service
+request_dict = MessageUtils.json_payload_to_dict(request)
+http_res = requests.get("http://geoip.opendxl.io/{0}/{1}".format(
+    request_dict["format"], request_dict["host"]))
+MessageUtils.encode_payload(res, http_res.content)
+```
