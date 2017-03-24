@@ -95,3 +95,5 @@ opendxl-geolocation\
 ```
 
 The `geolocation` directory contains the Python code for the generated application.
+
+### Modify Request Handler callback
