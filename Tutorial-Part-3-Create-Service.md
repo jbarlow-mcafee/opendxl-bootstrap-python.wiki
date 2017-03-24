@@ -36,6 +36,6 @@ className=GeolocationHostLookupRequestCallback
 
 For complete details about the `application-template` configuration file and its related properties refer to [this page](https://github.com/opendxl/opendxl-bootstrap-python/wiki/Application-Template#configuration-file).
 
-In this particular case a single service (`geolocation_service`) is being created that has a single request handler (`geolocation_service_hostlookup`).
+In this particular case a single DXL service (`geolocation_service`) is being created that has a single request handler (`geolocation_service_hostlookup`). The topic associated with the request handler is `/mycompany/service/geolocation/host_lookup`.
 
 
