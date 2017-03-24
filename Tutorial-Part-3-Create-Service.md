@@ -70,3 +70,5 @@ opendxl-geolocation\
 ## Modify Application
 
 In this step the Geolocation functionality will be integrated into the generated application.
+
+### Change to the application directory
