@@ -1,1 +1,1 @@
-s
+This OpenDXL Bootstrap tutorial walks through the steps necessary to create an OpenDXL application that exposes a DXL service to the fabric. 
