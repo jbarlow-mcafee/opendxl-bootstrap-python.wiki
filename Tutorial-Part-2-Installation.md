@@ -4,6 +4,6 @@ The following steps walk through installing the OpenDXL Bootstrap application.
 1. Extract the distribution file (.zip).
 1. Use ``pip`` to install the Pthon wheel (.whl) file located in the ``lib`` directory of the extracted distribution.
 
-``pip install lib\dxlbootstrap-<version>-py2.7-none-any.whl``
+    ``pip install lib\dxlbootstrap-<version>-py2.7-none-any.whl``
 
 1. sdfsdf
