@@ -21,8 +21,8 @@
   * [Output](Client-Template#output)
 
 **Tutorial**
-  * Part 1 - Overview
-  * Part 2 - Installation
+  * [Part 1 - Overview](Bootstrap Tutorial Overview)
+  * [Part 2 - Installation](Bootstrap Tutorial Installation)
 
 **Documentation**
 
