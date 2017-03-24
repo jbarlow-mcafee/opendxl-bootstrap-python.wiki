@@ -116,3 +116,7 @@ import requests
 from dxlclient.callbacks import RequestCallback
 ...
 ```
+
+### Do something...
+
+Change the following code in the `on_request` handler method from:
