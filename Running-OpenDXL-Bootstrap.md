@@ -1,6 +1,6 @@
 Once the OpenDXL Bootstrap Application has been installed it can be executed using the following command line:
 
-`python -m dxlbootstrap <template-name> <template-configuration-file> [output-directory]`
+    `python -m dxlbootstrap <template-name> <template-configuration-file> [output-directory]`
 
 The arguments are detailed in the table below:
 
@@ -12,4 +12,4 @@ The arguments are detailed in the table below:
 
 For example:
 
-`python -m dxlbootstrap application-template config/application-template.config myapp-output`
+    `python -m dxlbootstrap application-template config/application-template.config myapp-output`
