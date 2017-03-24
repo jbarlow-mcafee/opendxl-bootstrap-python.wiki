@@ -3,4 +3,5 @@ This tutorial walks through the steps necessary to create an OpenDXL _applicatio
 The DXL service created in this tutorial allows for DXL clients to query [Geolocation](http://en.wikipedia.org/wiki/Geolocation) information about IP addresses and host names. The service determines the Geolocation information by delegating incoming requests to an external RESTful web service (the service wraps the web service).
 
 > The source code for the Web Service used in this tutorial can be found in the following GitHub repsitory:
+>
 > https://github.com/fiorix/freegeoip
