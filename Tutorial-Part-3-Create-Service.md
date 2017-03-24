@@ -73,6 +73,6 @@ In this step the Geolocation functionality will be integrated into the generated
 
 ### Change to the application directory
 
-At this point change to the application directory:
+At this point change to the generated application directory:
 
 `cd app`
