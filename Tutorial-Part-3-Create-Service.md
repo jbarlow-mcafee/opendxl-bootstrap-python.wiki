@@ -76,3 +76,20 @@ In this step the Geolocation functionality will be integrated into the generated
 At this point change to the generated application directory:
 
 `cd app`
+
+The contents of the application directory should appear as follows:
+
+```
+opendxl-geolocation\
+    app\
+        config\
+        dist.py
+        Dockerfile
+        geolocation\
+        LICENSE
+        MANIFEST.in
+        README
+        README.md
+        sample\
+        setup.py
+```
