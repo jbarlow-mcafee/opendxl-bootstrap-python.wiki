@@ -166,3 +166,8 @@ Since the application requires the [Requests](http://docs.python-requests.org/en
 
 `pip install requests`
 
+### Start application
+
+Execute the following command in the application directory to start the application:
+
+
