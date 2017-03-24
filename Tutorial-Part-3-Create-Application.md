@@ -168,6 +168,5 @@ Since the application requires the [Requests](http://docs.python-requests.org/en
 
 ### Start application
 
-Execute the following command in the application directory to start the application:
-
+To start the application, execute the following command from within the application directory:
 
