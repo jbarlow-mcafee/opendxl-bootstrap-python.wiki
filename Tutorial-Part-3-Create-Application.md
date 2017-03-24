@@ -106,7 +106,7 @@ Open the `requesthandler.py` file within the `geolocation` directory for editing
 
 ### Import requests library
 
-Add an import of the `requests` library to the request handlers file as shown below:
+Add an import of the `requests` library to the top of the request handlers file as shown below:
 
 ```
 import logging
