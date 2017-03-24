@@ -7,6 +7,11 @@
 * [Latest Release](https://github.com/opendxl/opendxl-bootstrap-python/releases/latest)
 * [[FAQ]]
 
+**Tutorial**
+  * [Part 1 - Overview](Tutorial-Part-1-Overview)
+  * [Part 2 - Installation](Tutorial-Part-2-Installation)
+  * [Part 3 - Create Application](Tutorial-Part-3-Create-Application)
+
 **Usage**
 
   * [Running Bootstrap](Running-OpenDXL-Bootstrap)
@@ -19,11 +24,6 @@
 * [Client](Client-Template)
   * [Configuration File](Client-Template#configuration-file)
   * [Output](Client-Template#output)
-
-**Tutorial**
-  * [Part 1 - Overview](Tutorial-Part-1-Overview)
-  * [Part 2 - Installation](Tutorial-Part-2-Installation)
-  * [Part 3 - Create Application](Tutorial-Part-3-Create-Application)
 
 **Documentation**
 
