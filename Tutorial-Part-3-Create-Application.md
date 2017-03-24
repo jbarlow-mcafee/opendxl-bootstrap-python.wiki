@@ -193,7 +193,7 @@ In this step the Geolocation functionality will be integrated into the _basic sa
 
 Open the `basic_sample.py` file within the `sample\basic` directory for editing.
 
-Change the following code in the sample:
+Change the following code in the sample from:
 
 ```python
 # Send request that will trigger request callback 'geolocation_service_hostlookup'
