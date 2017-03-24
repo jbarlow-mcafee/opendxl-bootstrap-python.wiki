@@ -1,6 +1,6 @@
 The following steps walk through installing the OpenDXL Bootstrap application.
 
-1. Ensure the OpenDXL Bootstrap application prerequisites have been met.
+1. Ensure the OpenDXL Bootstrap application [prerequisites](Prerequisites) have been met.
 1. Download the [latest release](https://github.com/opendxl/opendxl-bootstrap-python/releases/latest) of the OpenDXL Bootstrap application (dxlbootstrap-python-dist-\<version\>.zip).
 1. Extract the distribution file (.zip).
 1. Use ``pip`` to install the Python wheel (.whl) file located in the ``lib`` directory of the extracted distribution.
