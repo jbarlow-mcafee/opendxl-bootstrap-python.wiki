@@ -47,7 +47,8 @@ Create a file in the `opendxl-geolocation` directory named `application-template
 At this point the contents of the `opendxl-geolocation` directory should appear as follows:
 
 ```
-application-template.config
+opendxl-geolocation\
+    application-template.config
 ```
 
 ### Run Bootstrap
