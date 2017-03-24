@@ -2,4 +2,4 @@ This step walks through the creation of an OpenDXL _application_ that exposes a 
 
 ### Create Workspace Directory
 
-The first step is to create a directory that will be used throughout this tutorial.
+The first step is to create a directory that will be used as a workspace throughout the rest of this tutorial.
