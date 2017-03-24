@@ -6,6 +6,6 @@ The first step is to create a directory that will be used as a workspace through
 
 `mkdir opendxl-geoip`
 
-Switch to the newly created directory:
+Change to the newly created directory:
 
 `cd opendxl-geoip`
