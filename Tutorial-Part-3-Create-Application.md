@@ -129,7 +129,7 @@ MessageUtils.encode_payload(res, "geolocation_service_hostlookup response payloa
 To the following:
 
 ```python
-# Read DXL request payload into Python dictionary
+# Read DXL request payload into dictionary
 request_dict = MessageUtils.json_payload_to_dict(request)
 
 # Invoke Geolocation web service
