@@ -57,4 +57,4 @@ At this point the OpenDXL Bootstrap application will be executed which will resu
 
 To generate the application, perform the following command from the `opendxl-geolocation` directory.
 
-python -m dxlbootstrap application-template application-template.config app
+`python -m dxlbootstrap application-template application-template.config app`
