@@ -22,7 +22,7 @@
 
 **Tutorial**
   * [Part 1 - Overview](Tutorial-Part-1-Overview)
-  * [Part 2 - Installation](Bootstrap Tutorial Installation)
+  * [Part 2 - Installation](Tutorial-Part-2-Installation)
 
 **Documentation**
 
