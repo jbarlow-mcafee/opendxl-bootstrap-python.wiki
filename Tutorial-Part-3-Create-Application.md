@@ -103,3 +103,16 @@ In this step the request handler callback (`GeolocationHostLookupRequestCallback
 ### Edit request handlers Python file
 
 Open the `requesthandler.py` file within the `geolocation` directory for editing. This file contains all of the request handlers that were generated for the application. In this particular case there is only one request handler (`GeolocationHostLookupRequestCallback`).
+
+### Add requests package
+
+Add an import of the `requests` package to the request handlers file as shown below:
+
+```
+import logging
+# Requests library
+import requests
+
+from dxlclient.callbacks import RequestCallback
+...
+```
