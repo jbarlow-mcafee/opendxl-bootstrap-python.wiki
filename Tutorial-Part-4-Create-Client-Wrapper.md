@@ -20,7 +20,7 @@ else:
         request_topic, res.error_message, res.error_code)
 ```
 
-While not overly complex, there are several aspects of the code above worth noting:
+While not overly complex, there are several aspects of this code worth noting:
 
 * ~8 lines are required to invoke the service (with error checking)
 * The invoker must have knowledge of the DXL topic associated with the service (``/mycompany/service/geolocation/host_lookup``)
