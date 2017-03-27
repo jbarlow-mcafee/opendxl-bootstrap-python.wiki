@@ -136,7 +136,7 @@ Open the `client.py` file within the `geolocationclient` directory for editing. 
 
 #### Add supported formats list
 
-Add the list of valid formats to the top of the class definition as shown below:
+Add the list of valid output formats to the top of the class definition as shown below:
 
 ```python
 class GeolocationClient(Client):
@@ -145,10 +145,12 @@ class GeolocationClient(Client):
     """
 
     # The valid output formats
-    FORMATS = ["json", "csv", "xml", "dict"]
+    OUT_FORMATS = ["json", "csv", "xml", "dict"]
 
     ...
 ```
+
+This allows users of the client to determine the list of output formats that are supported by the client.
 
 #### Add Lookup method
 
@@ -174,7 +176,7 @@ def host_lookup(self, host, out_format="dict"):
     :return: The result of the lookup
     """
     # Validate specified output format
-    if out_format not in GeolocationClient.FORMATS:
+    if out_format not in GeolocationClient.OUT_FORMATS:
         raise Exception("Unknown format: {0}".format(out_format))
 
     # Create the DXL request message
