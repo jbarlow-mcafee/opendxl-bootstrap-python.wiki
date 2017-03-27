@@ -63,4 +63,4 @@ includeExampleMethod=yes
 
 For complete details about the `client-template` configuration file and its related properties refer to [this page](Client-Template#configuration-file).
 
-In this particular case, a client class named `GeoLocationClient` will be generated. Further, the `includeExampleMethod` property is set to `yes` which will result in an example method being generated. This method will be modified later to include Geolocation-specific functionality.
+In this particular case, a client class named `GeoLocationClient` will be generated. Additionally, the `includeExampleMethod` property is set to `yes` which will result in an example method being generated. This method will be modified later to include Geolocation-specific functionality.
