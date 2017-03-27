@@ -249,3 +249,5 @@ Response for geolocation_service_hostlookup: '{"ip":"161.69.29.243","country_cod
 region_code":"CA","region_name":"California","city":"Santa Clara","zip_code":"95054","time_zone":"America/Los_Angeles","
 latitude":37.3961,"longitude":-121.9617,"metro_code":807}'
 ```
+
+As shown above, the response is received in JSON format and includes the Geolocation information for ``mcafee.com``.
