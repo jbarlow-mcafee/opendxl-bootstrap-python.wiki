@@ -154,7 +154,7 @@ The changes above achieve the following:
 
 ## Run Application
 
-In this step, the Geolocation application will be started. Once started, the application will run forever, waiting for incoming geolocation lookup requests via the DXL fabric.
+In this step, the Geolocation application will be started. Once started, the application will run forever, waiting for incoming Geolocation lookup requests via the DXL fabric.
 
 ### Populate DXL client configuration file
 
