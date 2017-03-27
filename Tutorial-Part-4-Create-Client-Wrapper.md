@@ -150,7 +150,7 @@ class GeolocationClient(Client):
     ...
 ```
 
-This allows users of the client to determine the list of output formats that are supported by the client.
+This allows users of the client to determine the list of output formats that are supported by its methods.
 
 #### Add Lookup method
 
