@@ -134,7 +134,7 @@ In this step the Geolocation client class (`GeolocationClient`) will be modified
 
 Open the `client.py` file within the `geolocationclient` directory for editing. This file contains the `GeolocationClient` class.
 
-#### Add supported formats list
+#### Add supported output formats
 
 Add the list of valid output formats to the top of the class definition as shown below:
 
