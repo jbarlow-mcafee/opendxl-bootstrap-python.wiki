@@ -163,7 +163,7 @@ def my_example_method(self):
     return MessageUtils.json_payload_to_dict(response)    
 ```
 
-With the following:
+With the following method (`host_lookup`):
 
 ```python
 def host_lookup(self, host, out_format="dict"):
