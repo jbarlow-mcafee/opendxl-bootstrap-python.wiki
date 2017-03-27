@@ -29,3 +29,7 @@ While not overly complex, there are several aspects of the code above worth noti
 * When invoking the service a reasonable timeout must be specified (based on the service being invoked)
 * Any errors resulting from the service invocation must be handled
 * The invoker must have knowledge of the payload format for the DXL response message
+
+All of the items listed above can be eliminated through the use of a _client wrapper_. The purpose of a client wrapper to allow users to access the features of a DXL fabric (services and events) without having to focus on lower-level details such as message topics, message formats, etc.
+
+The remainder of this portion of the tutorial will focus on creating a client wrapper for the Geolocation service.
