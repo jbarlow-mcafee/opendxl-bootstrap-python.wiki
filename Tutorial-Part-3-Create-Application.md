@@ -221,3 +221,38 @@ The changes above achieve the following:
   * ``format`` : The format for the response (``json``)
 
 * The dictionary is converted to JSON and placed in the DXL request message's payload.
+
+## Run Sample
+
+In this step, the Geolocation application sample will be executed. Ensure the application that exposes the Geolocation service is still running ([see "Run Application", above](#run-application))
+
+### Populate DXL client configuration file
+
+Prior to running the application, the `dxlclient.config` file located in the `config` directory of the application must be modified to include the information necessary to connect to the DXL fabric.
+
+The steps to populate this configuration file are the same as those documented in the OpenDXL Python SDK, see the [OpenDXL Python SDK Samples Configuration page](https://opendxl.github.io/opendxl-client-python/pydoc/sampleconfig.html) for more information.
+
+### Install Requests library
+
+Since the application requires the [Requests](http://docs.python-requests.org/en/master/) library, it must be installed. Run the following command to ensure the Requests library is available.
+
+`pip install requests`
+
+### Start application
+
+To start the application, execute the following command from within the application directory (`opendxl-geolocation\app`):
+
+`python -m geolocation config`
+
+The output should appear similar to the following:
+
+```
+Running application ...
+On 'run' callback.
+On 'load configuration' callback.
+Incoming message configuration: queueSize=1000, threadCount=10
+Message callback configuration: queueSize=1000, threadCount=10
+Attempting to connect to DXL fabric ...
+Connected to DXL fabric.
+On 'DXL connect' callback.
+```
