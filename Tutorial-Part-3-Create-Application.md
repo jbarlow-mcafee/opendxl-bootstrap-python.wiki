@@ -211,3 +211,11 @@ req_dict = {"format": "json", "host": "mcafee.com"}
 # Convert dictionary to JSON and set as DXL request payload
 MessageUtils.dict_to_json_payload(req, req_dict)
 ```
+
+The changes above achieve the following:
+
+* A Python dictionary (``dict``) is created that contains the information to include in the request.
+  The parameters are as follows:
+  * ``host`` : A host name to retrieve Geolocation information for, in this case ``mcafee.com``
+  * ``format`` : The format for the response, in this case ``json``
+* The dictionary is converted to JSON and placed in the DXL request message's payload.
