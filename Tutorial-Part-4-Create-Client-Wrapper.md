@@ -12,7 +12,7 @@ req_dict = {"format": "json", "host": "mcafee.com"}
 # Convert dictionary to JSON and set as DXL request payload
 MessageUtils.dict_to_json_payload(req, req_dict)
 
-res = client.sync_request(req)
+res = client.sync_request(req, timeout=30)
 if res.message_type is not Message.MESSAGE_TYPE_ERROR:
     print "Response for geolocation_service_hostlookup: '{0}'".format(MessageUtils.decode_payload(res))
 else:
