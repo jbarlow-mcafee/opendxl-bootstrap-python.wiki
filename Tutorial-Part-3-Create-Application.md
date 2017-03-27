@@ -99,15 +99,15 @@ opendxl-geolocation\
 
 The `geolocationservice` directory contains the Python code for the generated application.
 
-## Modify Request Handler callback
+### Modify Request Handler callback
 
 In this step the request handler callback (`GeolocationHostLookupRequestCallback`) will be modified to delegate requests to the Geolocation web service.
 
-### Edit request handlers Python file
+#### Edit request handlers Python file
 
 Open the `requesthandler.py` file within the `geolocationservice` directory for editing. This file contains all of the request handlers that were generated for the application. In this particular case there is only one request handler (`GeolocationHostLookupRequestCallback`).
 
-### Import requests library
+#### Import requests library
 
 Add an import of the `requests` library to the top of the request handlers file as shown below:
 
@@ -120,7 +120,7 @@ from dxlclient.callbacks import RequestCallback
 ...
 ```
 
-### Invoke Geolocation web service
+#### Invoke Geolocation web service
 
 Change the following code in the `on_request` handler method from:
 
