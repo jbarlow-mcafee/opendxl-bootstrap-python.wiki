@@ -36,4 +36,4 @@ The remainder of this portion of the tutorial will focus on creating a client wr
 
 ## Workspace Directory
 
-The first step is to open a command prompt/shell in the workspace directory that was created in the previous portion of this tutorial (See, ["Create Workspace Directory"](Tutorial-Part-3-Create-Application#create-workspace-directory)
+The first step is to open a command prompt/shell in the workspace directory that was created in the previous portion of this tutorial (See, ["Create Workspace Directory"](Tutorial-Part-3-Create-Application#create-workspace-directory))
