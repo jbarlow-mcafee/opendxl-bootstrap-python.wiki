@@ -214,7 +214,7 @@ MessageUtils.dict_to_json_payload(req, req_dict)
 
 The changes above achieve the following:
 
-* A Python dictionary (``dict``) is created that contains the information to include in the request.
+* A Python dictionary (``dict``) is created that contains the information to include in the DXL request message.
 
   The parameters are as follows:
   * ``host`` : A host name to retrieve Geolocation information for, in this case ``mcafee.com``
