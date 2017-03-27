@@ -33,3 +33,7 @@ While not overly complex, there are several aspects of this code worth noting:
 All of the items listed above can be eliminated through the use of a _client wrapper_. The purpose of a client wrapper to allow users to access the features of a DXL fabric (services and events) without having to focus on lower-level details such as message topics, message formats, etc.
 
 The remainder of this portion of the tutorial will focus on creating a client wrapper for the Geolocation service.
+
+== Workspace Directory
+
+The first step is to open a command prompt/shell in the workspace directory that was created in the previous portion of this tutorial (See, ["Create Workspace Directory"](Tutorial-Part-3-Create-Application#create-workspace-directory)
