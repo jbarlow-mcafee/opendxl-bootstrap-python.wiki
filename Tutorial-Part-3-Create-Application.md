@@ -59,7 +59,7 @@ To generate the application, execute the following command from the `opendxl-geo
 
 `python -m dxlbootstrap application-template application-template.config app`
 
-The command above creates a project using the ``application-template`` using the properties in the configuration file that was created previously (``application-template.config``). The output of the generation is placed in the ``app`` output directory.
+The command above creates a project using the ``application-template`` with the properties in the configuration file created previously (``application-template.config``). The output of the generation is placed in the ``app`` output directory.
 
 If the generation is successful, the message `Generation succeeded` will be displayed. The contents of the `opendxl-geolocation` directory should now appear as follows:
 
