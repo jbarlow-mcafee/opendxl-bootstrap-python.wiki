@@ -184,6 +184,8 @@ Incoming message configuration: queueSize=1000, threadCount=10
 Message callback configuration: queueSize=1000, threadCount=10
 Attempting to connect to DXL fabric ...
 Connected to DXL fabric.
+Registering service: geolocation_service
+Registering request callback: geolocation_service_hostlookup
 On 'DXL connect' callback.
 ```
 
