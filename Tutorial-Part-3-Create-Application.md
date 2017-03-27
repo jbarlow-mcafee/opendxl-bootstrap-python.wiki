@@ -86,6 +86,7 @@ opendxl-geolocation\
     app\
         config\
         dist.py
+        doc\
         Dockerfile
         geolocationservice\
         LICENSE
