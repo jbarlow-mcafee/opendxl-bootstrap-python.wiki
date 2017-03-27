@@ -64,3 +64,16 @@ includeExampleMethod=yes
 For complete details about the `client-template` configuration file and its related properties refer to [this page](Client-Template#configuration-file).
 
 In this particular case, a client class named `GeoLocationClient` will be generated. Additionally, the `includeExampleMethod` property is set to `yes` which will result in an example method being generated. This method will be modified later to include Geolocation-specific functionality.
+
+### Create client template configuration file
+
+Create a file in the `opendxl-geolocation` directory named `client-template.config`. Paste the contents of the configuration listed above into this file and save it.
+
+At this point the contents of the `opendxl-geolocation` directory should appear as follows:
+
+```
+opendxl-geolocation\
+    app\
+    application-template.config
+    client-template.config
+```
