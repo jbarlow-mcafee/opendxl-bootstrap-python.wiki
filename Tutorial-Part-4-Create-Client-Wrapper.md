@@ -62,3 +62,5 @@ includeExampleMethod=yes
 ```
 
 For complete details about the `client-template` configuration file and its related properties refer to [this page](Client-Template#configuration-file).
+
+In this particular case a client class named `GeoLocationClient` will be generated.
