@@ -236,7 +236,7 @@ Prior to running the application, the `dxlclient.config` file located in the `sa
 
 The steps to populate this configuration file are the same as those documented in the OpenDXL Python SDK, see the [OpenDXL Python SDK Samples Configuration page](https://opendxl.github.io/opendxl-client-python/pydoc/sampleconfig.html) for more information.
 
-### Run sample
+### Run basic sample
 
 To run the _basic sample_, execute the following command from within the application directory (`opendxl-geolocation\app`):
 
