@@ -125,3 +125,11 @@ opendxl-geolocation\
 ```
 
 The `geolocationclient` directory contains the Python code for the generated client.
+
+### Modify GeolocationClient class
+
+In this step the Geolocation client class (`GeolocationClient`) will be modified to invoke the Geolocation DXL service (created in the previous section of this tutorial).
+
+#### Edit client Python file
+
+Open the `client.py` file within the `geolocationclient` directory for editing. This file contains the `GeolocationClient` class.
