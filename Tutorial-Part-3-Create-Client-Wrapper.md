@@ -1,1 +1,1 @@
-The previous section of this tutorial (["Create Application"](Tutorial-Part-3-Create-Application)) walked through the steps to create an _application_ that exposes a [Geolocation](http://en.wikipedia.org/wiki/Geolocation) DXL service.
+The previous portion of this tutorial (["Create Application"](Tutorial-Part-3-Create-Application)) walked through the steps to create an _application_ that exposes a [Geolocation](http://en.wikipedia.org/wiki/Geolocation) DXL service.
