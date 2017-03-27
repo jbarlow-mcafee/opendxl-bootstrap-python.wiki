@@ -4,7 +4,13 @@ The previous portion of this tutorial (["Create Application"](Tutorial-Part-3-Cr
 # Send request that will trigger request callback 'geolocation_service_hostlookup'
 request_topic = "/mycompany/service/geolocation/host_lookup"
 req = Request(request_topic)
-MessageUtils.encode_payload(req, "geolocation_service_hostlookup request payload")
+
+# Create dictionary with host to lookup and response format 
+req_dict = {"format": "json", "host": "mcafee.com"}
+
+# Convert dictionary to JSON and set as DXL request payload
+MessageUtils.dict_to_json_payload(req, req_dict)
+
 res = client.sync_request(req)
 if res.message_type is not Message.MESSAGE_TYPE_ERROR:
     print "Response for geolocation_service_hostlookup: '{0}'".format(MessageUtils.decode_payload(res))
