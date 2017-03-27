@@ -224,7 +224,7 @@ The changes above achieve the following:
 
 ## Run Sample
 
-In this step, the Geolocation application sample will be executed. Ensure the application that exposes the Geolocation service is still running (see ["Run Application"](#run-application), above)
+In this step, the Geolocation application sample will be executed. Ensure the application that exposes the Geolocation service is still running (see ["Run Application"](#run-application), above).
 
 ### Populate DXL client configuration file
 
