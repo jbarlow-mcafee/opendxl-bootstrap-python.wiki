@@ -136,7 +136,7 @@ Open the `client.py` file within the `geolocationclient` directory for editing. 
 
 #### Add Lookup method
 
-Replace the entire `my_example_method` method:
+Replace the entire `my_example_method` implementation:
 
 ```python
 
