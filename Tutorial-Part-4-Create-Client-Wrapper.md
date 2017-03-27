@@ -19,3 +19,5 @@ else:
     print "Error invoking service with topic '{0}': {1} ({2})".format(
         request_topic, res.error_message, res.error_code)
 ```
+
+While not overly complex, 
