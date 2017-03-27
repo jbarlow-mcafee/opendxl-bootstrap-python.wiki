@@ -234,19 +234,14 @@ The steps to populate this configuration file are the same as those documented i
 
 ### Run sample
 
-To start the application, execute the following command from within the application directory (`opendxl-geolocation\app`):
+To run the _basic sample_, execute the following command from within the application directory (`opendxl-geolocation\app`):
 
-`python -m geolocation config`
+`python sample\basic\basic_sample.py`
 
 The output should appear similar to the following:
 
 ```
-Running application ...
-On 'run' callback.
-On 'load configuration' callback.
-Incoming message configuration: queueSize=1000, threadCount=10
-Message callback configuration: queueSize=1000, threadCount=10
-Attempting to connect to DXL fabric ...
-Connected to DXL fabric.
-On 'DXL connect' callback.
+Response for geolocation_service_hostlookup: '{"ip":"161.69.29.243","country_code":"US","country_name":"United States","
+region_code":"CA","region_name":"California","city":"Santa Clara","zip_code":"95054","time_zone":"America/Los_Angeles","
+latitude":37.3961,"longitude":-121.9617,"metro_code":807}'
 ```
