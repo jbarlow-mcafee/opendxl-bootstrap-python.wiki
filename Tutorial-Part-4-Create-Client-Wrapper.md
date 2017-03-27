@@ -23,3 +23,4 @@ else:
 While not overly complex, there are several aspects worth noting:
 
 * ~8 lines are required to invoke the service (with error checking)
+* The invoker must know the DXL topic associated with the service (``/mycompany/service/geolocation/host_lookup``)
