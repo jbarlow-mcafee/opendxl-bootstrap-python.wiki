@@ -18,7 +18,7 @@ The Bootstrap application requires a configuration file that defines the propert
 
 ```
 [Application]
-name=geolocation
+name=geolocationservice
 fullName=Geolocation Service
 appClassName=GeolocationService
 copyright=Copyright 2017
@@ -87,7 +87,7 @@ opendxl-geolocation\
         config\
         dist.py
         Dockerfile
-        geolocation\
+        geolocationservice\
         LICENSE
         MANIFEST.in
         README
@@ -96,7 +96,7 @@ opendxl-geolocation\
         setup.py
 ```
 
-The `geolocation` directory contains the Python code for the generated application.
+The `geolocationservice` directory contains the Python code for the generated application.
 
 ## Modify Request Handler callback
 
@@ -104,7 +104,7 @@ In this step the request handler callback (`GeolocationHostLookupRequestCallback
 
 ### Edit request handlers Python file
 
-Open the `requesthandler.py` file within the `geolocation` directory for editing. This file contains all of the request handlers that were generated for the application. In this particular case there is only one request handler (`GeolocationHostLookupRequestCallback`).
+Open the `requesthandler.py` file within the `geolocationservice` directory for editing. This file contains all of the request handlers that were generated for the application. In this particular case there is only one request handler (`GeolocationHostLookupRequestCallback`).
 
 ### Import requests library
 
@@ -172,7 +172,7 @@ Since the application requires the [Requests](http://docs.python-requests.org/en
 
 To start the application, execute the following command from within the application directory (`opendxl-geolocation\app`):
 
-`python -m geolocation config`
+`python -m geolocationservice config`
 
 The output should appear similar to the following:
 
