@@ -133,3 +133,51 @@ In this step the Geolocation client class (`GeolocationClient`) will be modified
 #### Edit client Python file
 
 Open the `client.py` file within the `geolocationclient` directory for editing. This file contains the `GeolocationClient` class.
+
+#### Add Lookup method
+
+Replace the entire `my_example_method` method:
+
+```python
+
+def my_example_method(self):
+
+    ...
+
+    return MessageUtils.json_payload_to_dict(response)    
+```
+
+With the following:
+
+```python
+def host_lookup(self, host, out_format="dict"):
+    """
+    Performs Geolocation lookup for specified host
+    :param host: The host to lookup
+    :param out_format: The output format
+    :return: The result of the lookup
+    """
+    # Validate specified output format
+    if out_format not in GeolocationClient.FORMATS:
+        raise Exception("Unknown format: {0}".format(out_format))
+
+    # Create the DXL request message
+    request = Request("/mycompany/service/geolocation/host_lookup")
+
+    # Set the payload on the request message (Python dictionary to JSON payload)
+    MessageUtils.dict_to_json_payload(
+        request,
+        {
+            "host": host,
+            "format": ("json" if out_format is "dict" else out_format)
+        })
+
+    # Perform a synchronous DXL request
+    response = self._dxl_sync_request(request)
+
+    if out_format is "dict":
+        return MessageUtils.json_payload_to_dict(response)
+    else:
+        return MessageUtils.decode_payload(response)
+```
+
