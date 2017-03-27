@@ -97,3 +97,31 @@ opendxl-geolocation\
     application-template.config
     client-template.config
 ```
+
+## Modify Client
+
+In this step the Geolocation functionality will be integrated into the generated client.
+
+### Change to the client directory
+
+At this point change to the generated client directory:
+
+`cd client`
+
+The contents of the client directory should appear as follows:
+
+```
+opendxl-geolocation\
+    client\
+        dist.py
+        doc\
+        geolocationclient\
+        LICENSE
+        MANIFEST.in
+        README
+        README.md
+        sample\
+        setup.py
+```
+
+The `geolocationservice` directory contains the Python code for the generated application.
