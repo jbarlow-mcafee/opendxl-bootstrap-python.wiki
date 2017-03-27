@@ -217,7 +217,7 @@ The changes above achieve the following:
 * A Python dictionary (``dict``) is created that contains the information to include in the DXL request message.
 
   The parameters are as follows:
-  * ``host`` : A host name to retrieve Geolocation information for, in this case ``mcafee.com``
-  * ``format`` : The format for the response, in this case ``json``
+  * ``host`` : The host name to retrieve Geolocation information for (``mcafee.com``)
+  * ``format`` : The format for the response (``json``)
 
 * The dictionary is converted to JSON and placed in the DXL request message's payload.
