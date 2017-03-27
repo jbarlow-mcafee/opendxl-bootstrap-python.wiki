@@ -124,4 +124,4 @@ opendxl-geolocation\
         setup.py
 ```
 
-The `geolocationservice` directory contains the Python code for the generated application.
+The `geolocationclient` directory contains the Python code for the generated client.
