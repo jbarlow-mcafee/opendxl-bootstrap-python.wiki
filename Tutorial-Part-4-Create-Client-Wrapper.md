@@ -23,4 +23,5 @@ else:
 While not overly complex, there are several aspects worth noting in the code above:
 
 * ~8 lines are required to invoke the service (with error checking)
-* The invoker must know the DXL topic associated with the service (``/mycompany/service/geolocation/host_lookup``)
+* The invoker must have knowledge of the DXL topic associated with the service (``/mycompany/service/geolocation/host_lookup``)
+* The invoker must have knowledge of the payload format for the DXL request message associated with the service (JSON, which fields are associated, etc.)
