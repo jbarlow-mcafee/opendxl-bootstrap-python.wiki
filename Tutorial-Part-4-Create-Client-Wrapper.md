@@ -134,6 +134,20 @@ In this step the Geolocation client class (`GeolocationClient`) will be modified
 
 Open the `client.py` file within the `geolocationclient` directory for editing. This file contains the `GeolocationClient` class.
 
+#### Add supported formats list
+
+Add the list of valid formats to the top of the class definition as shown below:
+
+```python
+class GeolocationClient(Client):
+    """
+    The "Geolocation Client" client wrapper class.
+    """
+
+    # The valid output formats
+    FORMATS = ["json", "csv", "xml", "dict"]
+```
+
 #### Add Lookup method
 
 Replace the entire `my_example_method` implementation:
