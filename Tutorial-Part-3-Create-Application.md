@@ -34,7 +34,7 @@ topic=/mycompany/service/geolocation/host_lookup
 className=GeolocationHostLookupRequestCallback
 ```
 
-For complete details about the `application-template` configuration file and its related properties refer to [this page](https://github.com/opendxl/opendxl-bootstrap-python/wiki/Application-Template#configuration-file).
+For complete details about the `application-template` configuration file and its related properties refer to [this page](Application-Template#configuration-file).
 
 In this particular case, a single DXL service (`geolocation_service`) is defined with a single request handler (`geolocation_service_hostlookup`). The topic associated with the request handler is defined as `/mycompany/service/geolocation/host_lookup`. The callback class, `GeolocationHostLookupRequestCallback` will be invoked each time an incoming DXL request is received by the service on the host lookup topic.
 
@@ -59,7 +59,7 @@ To generate the application, execute the following command from the `opendxl-geo
 
 `python -m dxlbootstrap application-template application-template.config app`
 
-The command above creates a project using the ``application-template`` with the properties in the configuration file created previously (``application-template.config``). The output of the generation is placed in the ``app`` output directory. For complete details about the Bootstrap application command line and its related arguments refer to [this page](https://github.com/opendxl/opendxl-bootstrap-python/wiki/Running-OpenDXL-Bootstrap).
+The command above creates a project using the ``application-template`` with the properties in the configuration file created previously (``application-template.config``). The output of the generation is placed in the ``app`` output directory. For complete details about the Bootstrap application command line and its related arguments refer to [this page](Running-OpenDXL-Bootstrap).
 
 If the generation is successful, the message `Generation succeeded` will be displayed. The contents of the `opendxl-geolocation` directory should now appear as follows:
 
