@@ -146,6 +146,8 @@ class GeolocationClient(Client):
 
     # The valid output formats
     FORMATS = ["json", "csv", "xml", "dict"]
+
+    ...
 ```
 
 #### Add Lookup method
