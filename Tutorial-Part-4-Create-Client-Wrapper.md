@@ -34,6 +34,10 @@ All of the items listed above can be eliminated through the use of a _client wra
 
 The remainder of this portion of the tutorial will focus on creating a client wrapper for the Geolocation service.
 
+> **NOTE:** The `MessageUtils` class which is included in the OpenDXL Bootstrap library is used throughout the code presented in this portion of the tutorial. `MessageUtils` provides several convenience methods for setting and retrieving the payload on DXL messages (Python dictionary to JSON payload, etc.). 
+>
+> For complete details of the `MessageUtils` class please refer to the [Message Utilities Class Documentation](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/messageutils.html).
+
 ## Workspace Directory
 
 The first step is to open a command prompt/shell in the workspace directory that was created in the previous portion of this tutorial (See, ["Create Workspace Directory"](Tutorial-Part-3-Create-Application#create-workspace-directory))
