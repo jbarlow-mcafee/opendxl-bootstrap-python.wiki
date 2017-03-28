@@ -291,7 +291,7 @@ To run the _basic sample_, execute the following command from within the client 
 
 The output should appear similar to the following:
 
-```
+```python
 Response:
 {
     "city": "Santa Clara",
