@@ -1,5 +1,7 @@
 This step walks through the creation of an OpenDXL _application_ that exposes a single DXL service to the DXL fabric. The DXL service will allow for DXL clients to query [Geolocation](http://en.wikipedia.org/wiki/Geolocation) information for IP addresses and host names.
 
+> *NOTE:* The 
+
 ## Create Workspace Directory
 
 The first step is to create a directory that will be used as a workspace throughout the rest of this tutorial.
