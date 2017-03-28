@@ -221,3 +221,25 @@ Details regarding the `host_lookup` method are listed below:
 * The payload of the received DXL response message is decoded and returned to the invoker of the `host_lookup` method. If the output format is `dict` the payload is converted from JSON to a Python dictionary (`dict`) and returned.
 
 The important point to note about this method is that it hides the lower-level DXL details such as message topics, message formats, etc. from the user of the method in addition to providing client-side validation of parameters.
+
+## Modify Sample
+
+In this step the Geolocation functionality will be integrated into the _basic sample_ that is included with the generated client.
+
+### Edit Basic Sample file
+
+Open the `basic_sample.py` file within the `sample\basic` directory for editing.
+
+Change the following code in the sample from:
+
+```python
+# Invoke the example method
+resp_dict = client.my_example_method()
+```
+
+To the following:
+
+```python
+host = "mcafee.com"
+resp_dict = client.host_lookup(host)
+```
