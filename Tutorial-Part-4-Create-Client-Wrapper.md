@@ -243,3 +243,7 @@ To the following:
 host = "mcafee.com"
 resp_dict = client.host_lookup(host)
 ```
+
+The changes above achieve the following:
+
+* The `host_lookup` method is invoked with the host `mcafee.com`. Since an `out_format` is not specified, the output format will default to a Python dictionary (`dict`).
