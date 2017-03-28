@@ -292,7 +292,43 @@ To run the _basic sample_, execute the following command from within the client 
 The output should appear similar to the following:
 
 ```
-TODO
+Response:
+{
+    "city": "Santa Clara",
+    "country_code": "US",
+    "country_name": "United States",
+    "ip": "161.69.29.243",
+    "latitude": 37.3961,
+    "longitude": -121.9617,
+    "metro_code": 807,
+    "region_code": "CA",
+    "region_name": "California",
+    "time_zone": "America/Los_Angeles",
+    "zip_code": "95054"
+}
+
+CSV:
+161.69.29.243,US,United States,CA,California,Santa Clara,95054,America/Los_Angeles,37.3961,-121.9617,807
+
+XML:
+<Response>
+        <IP>161.69.29.243</IP>
+        <CountryCode>US</CountryCode>
+        <CountryName>United States</CountryName>
+        <RegionCode>CA</RegionCode>
+        <RegionName>California</RegionName>
+        <City>Santa Clara</City>
+        <ZipCode>95054</ZipCode>
+        <TimeZone>America/Los_Angeles</TimeZone>
+        <Latitude>37.3961</Latitude>
+        <Longitude>-121.9617</Longitude>
+        <MetroCode>807</MetroCode>
+</Response>
+
+JSON:
+{"ip":"161.69.29.243","country_code":"US","country_name":"United States","region_code":"CA","region_name":"California","
+city":"Santa Clara","zip_code":"95054","time_zone":"America/Los_Angeles","latitude":37.3961,"longitude":-121.9617,"metro
+_code":807}
 ```
 
 
