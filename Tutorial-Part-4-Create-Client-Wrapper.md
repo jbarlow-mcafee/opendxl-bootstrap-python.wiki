@@ -333,4 +333,4 @@ JSON:
 
 The output above contains the response for each of the four invocations of the Geolocation DXL service. The first invocation is the JSON representation of the dictionary (`dict`) that was returned from the `host_lookup` method.
 
-In summary, the client wrapper has reduced the approximately eight lines of code required to make a Geolocation DXL service invocation to one. Additionally, the users of this method are not exposed to the lower-level details of Geolocation service-specific DXL topics and message formats. 
+In summary, the client wrapper has reduced the approximately eight lines of code required to make a Geolocation DXL service invocation to one. Additionally, the users of this client are not exposed to the lower-level details of Geolocation service-specific DXL topics and message formats. 
