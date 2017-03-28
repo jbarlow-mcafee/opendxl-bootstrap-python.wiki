@@ -331,5 +331,5 @@ JSON:
 "zip_code":"95054","time_zone":"America/Los_Angeles","latitude":37.3961,"longitude":-121.9617,"metro_code":807}
 ```
 
-
+The output above contains the response for each of the four invocations of the Geolocation DXL service. The first invocation is the JSON representation of the dictionary (`dict`) that was returned from the `host_lookup` method.
 
