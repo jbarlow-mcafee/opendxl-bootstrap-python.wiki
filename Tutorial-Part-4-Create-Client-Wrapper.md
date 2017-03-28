@@ -209,3 +209,7 @@ def host_lookup(self, host, out_format="dict"):
         return MessageUtils.decode_payload(response)
 ```
 
+Details regarding the `host_lookup` method are listed below:
+
+* Foo
+* Bar
