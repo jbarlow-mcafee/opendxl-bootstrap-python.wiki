@@ -326,9 +326,7 @@ XML:
 </Response>
 
 JSON:
-{"ip":"161.69.29.243","country_code":"US","country_name":"United States","region_code":"CA","region_name":"California","
-city":"Santa Clara","zip_code":"95054","time_zone":"America/Los_Angeles","latitude":37.3961,"longitude":-121.9617,"metro
-_code":807}
+{"ip":"161.69.29.243","country_code":"US","country_name":"United States","region_code":"CA","region_name":"California","city":"Santa Clara","zip_code":"95054","time_zone":"America/Los_Angeles","latitude":37.3961,"longitude":-121.9617,"metro_code":807}
 ```
 
 
