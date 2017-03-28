@@ -248,18 +248,19 @@ The changes above achieve the following:
 
 * The `host_lookup` method is invoked with the host `mcafee.com`. Since an `out_format` is not specified, the output format will default to a Python dictionary (`dict`).
 
-Next, add the following lines:
-
-```python
-print "\nCSV:\n{0}".format(client.host_lookup(host, out_format="csv"))
-print "\nXML:\n{0}".format(client.host_lookup(host, out_format="xml"))
-print "\nJSON:\n{0}".format(client.host_lookup(host, out_format="json"))
-```
-
-After the statement that prints out the response:
+Next, After the statement that prints out the response: 
 
 ```python
 # Print out the response (convert dictionary to JSON for pretty printing)
 print "Response:\n{0}".format(
     MessageUtils.dict_to_json(resp_dict, pretty_print=True))
+```
+
+Add the following lines:
+
+```python
+print "\nCSV:\n{0}".format(client.host_lookup(host, out_format="csv"))
+print "\nXML:\n{0}".format(client.host_lookup(host, out_format="xml"))
+print "\nJSON:\n{0}".format(client.host_lookup(host, out_format="json"))
+
 ```
