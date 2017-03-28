@@ -216,3 +216,4 @@ Details regarding the `host_lookup` method are listed below:
   * `out_format`: The output format to return from the method. The `OUT_FORMATS` list contains the possible values for this parameter. The default output format is `dict` which results in a Python dictionary being returned.
 * The specified `out_format` is validated against the list of supported `OUT_FORMATS`. If an invalid output format is specified an `Exception` is raised.
 * A DXL request message is created with the topic associated with the Geolocation DXL service (`/mycompany/service/geolocation/host_lookup`).
+* A Python dictionary (`dict`) is created and with the  `host` and `out_format` specified. This dictionary is passed to the `MessageUtils` utility class which converts the Python dictionary to JSON and sets it on the payload of the DXL request message.
