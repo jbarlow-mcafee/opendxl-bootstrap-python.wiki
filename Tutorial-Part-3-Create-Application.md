@@ -1,6 +1,6 @@
 This step walks through the creation of an OpenDXL _application_ that exposes a single DXL service to the DXL fabric. The DXL service will allow for DXL clients to query [Geolocation](http://en.wikipedia.org/wiki/Geolocation) information for IP addresses and host names.
 
-> **NOTE:** The `MessageUtils` class which is part of the OpenDXL Bootstrap library is used throughout the code presented in this section of the tutorial. `MessageUtils` provides several convenience methods for setting and retrieving the payload on DXL messages (Python dictionary to JSON payload, etc.). For complete details of the `MessageUtils` class please refer to the [Message Utilities Class Documentation](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/messageutils.html).
+> **NOTE:** The `MessageUtils` class which is part of the OpenDXL Bootstrap library is used throughout the code presented in this portion of the tutorial. `MessageUtils` provides several convenience methods for setting and retrieving the payload on DXL messages (Python dictionary to JSON payload, etc.). For complete details of the `MessageUtils` class please refer to the [Message Utilities Class Documentation](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/messageutils.html).
 
 ## Create Workspace Directory
 
