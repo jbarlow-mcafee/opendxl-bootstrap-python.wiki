@@ -220,4 +220,4 @@ Details regarding the `host_lookup` method are listed below:
 * The Geolocation DXL service is invoked by calling the `_dxl_sync_request` method which is defined in the base `Client` class (see [Base Client Class Documentation](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/baseclient.html)). The `_dxl_sync_request` method contains the details for checking whether an error has occurred and raising an appropriate `Exception`. It also utilizes the `response_timeout` that is associated with the client instance when making the request.
 * The payload of the received DXL response message is decoded and returned to the invoker of the `host_lookup` method. If the output format is `dict` the payload is converted from JSON to a Python dictionary (`dict`) and returned.
 
-The important point to note about this method is that it hides the lower-level DXL details such as message topics, message formats, etc. from the user of the method.
+The important point to note about this method is that it hides the lower-level DXL details such as message topics, message formats, etc. from the user of the method in addition to providing client-side validation of parameters.
