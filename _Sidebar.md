@@ -26,6 +26,7 @@
 * [Client](Client-Template)
   * [Configuration File](Client-Template#configuration-file)
   * [Output](Client-Template#output)
+  * [Client Base Class](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/baseclient.html)
 
 **Documentation**
 
