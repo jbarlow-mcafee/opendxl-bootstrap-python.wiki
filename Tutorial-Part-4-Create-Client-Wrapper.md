@@ -248,7 +248,7 @@ The changes above achieve the following:
 
 * The `host_lookup` method is invoked with the host `mcafee.com`. Since an `out_format` is not specified, the output format will default to a Python dictionary (`dict`).
 
-Next, After the statement that prints out the response: 
+Next, after the statement that prints out the response from the initial `host_lookup` invocation: 
 
 ```python
 # Print out the response (convert dictionary to JSON for pretty printing)
