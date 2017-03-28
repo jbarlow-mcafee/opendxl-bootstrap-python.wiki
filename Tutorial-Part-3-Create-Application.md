@@ -181,7 +181,7 @@ To start the application, execute the following command from within the applicat
 
 The output should appear similar to the following:
 
-```
+```python
 Running application ...
 On 'run' callback.
 On 'load configuration' callback.
