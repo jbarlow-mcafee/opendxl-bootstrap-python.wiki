@@ -264,3 +264,7 @@ print "\nXML:\n{0}".format(client.host_lookup(host, out_format="xml"))
 print "\nJSON:\n{0}".format(client.host_lookup(host, out_format="json"))
 
 ```
+
+The changes above achieve the following:
+
+* The `host_lookup` method is invoked with the host `mcafee.com` for each possible output format (csv, xml, and json). The results for each of these lookup invocations is displayed.
