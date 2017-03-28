@@ -239,7 +239,7 @@ A new command prompt/shell will need to be opened for executing the sample.
 
 ### Populate DXL client configuration file for samples
 
-Prior to running the application, the `dxlclient.config` file located in the `sample` directory of the application must be modified to include the information necessary to connect to the DXL fabric.
+Prior to running the sample, the `dxlclient.config` file located in the `sample` directory of the application must be modified to include the information necessary to connect to the DXL fabric.
 
 The steps to populate this configuration file are the same as those documented in the OpenDXL Python SDK, see the [OpenDXL Python SDK Samples Configuration page](https://opendxl.github.io/opendxl-client-python/pydoc/sampleconfig.html) for more information.
 
