@@ -158,7 +158,9 @@ class GeolocationClient(Client):
     ...
 ```
 
-This allows users of the client to determine the list of output formats that are supported by its methods. The `dict` output format has been added to the list of formats supported by the Geolocation web service (json, csv, and xml). The `dict` output format will result in a Python dictionary being returned from the invoked method.
+This allows users of the client to determine the list of output formats that are supported by its methods. 
+
+The `dict` output format has been added to the list of formats supported by the Geolocation web service (json, csv, and xml). The `dict` output format will result in a Python dictionary being returned from the invoked method.
 
 #### Add Lookup method
 
