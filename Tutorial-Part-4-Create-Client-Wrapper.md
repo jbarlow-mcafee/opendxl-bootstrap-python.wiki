@@ -268,3 +268,32 @@ print "\nJSON:\n{0}".format(client.host_lookup(host, out_format="json"))
 The changes above achieve the following:
 
 * The `host_lookup` method is invoked with the host `mcafee.com` for each possible output format (csv, xml, and json). The results for each of these lookup invocations is displayed.
+
+## Run Sample
+
+In this step, the Geolocation client _basic sample_ will be executed. 
+
+Ensure the application that exposes the Geolocation service is running (see ["Run Application"](Tutorial-Part-3-Create-Application#run-application), above).
+
+A new command prompt/shell will need to be opened for executing the sample.
+
+### Populate DXL client configuration file for samples
+
+Prior to running the application, the `dxlclient.config` file located in the `sample` directory of the client must be modified to include the information necessary to connect to the DXL fabric.
+
+The steps to populate this configuration file are the same as those documented in the OpenDXL Python SDK, see the [OpenDXL Python SDK Samples Configuration page](https://opendxl.github.io/opendxl-client-python/pydoc/sampleconfig.html) for more information.
+
+### Run basic sample
+
+To run the _basic sample_, execute the following command from within the client directory (`opendxl-geolocation\client`):
+
+`python sample\basic\basic_sample.py`
+
+The output should appear similar to the following:
+
+```
+TODO
+```
+
+
+
