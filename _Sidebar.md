@@ -12,7 +12,8 @@
   * [Part 2 - Installation](Tutorial-Part-2:-Installation)
   * [Part 3 - Create Application](Tutorial-Part-3:-Create-Application)
   * [Part 4 - Create Client Wrapper](Tutorial-Part-4:-Create-Client-Wrapper)
-  * [Part 5 - Package Distributions](Tutorial-Part-5::-Package-Distributions)
+  * [Part 5 - Package Distributions](Tutorial-Part-5-Package-Distributions)
+[Tutorial-Part-5-Package-Distributions](Tutorial-Part-5:-Package-Distributions)
 
 **Usage**
 
