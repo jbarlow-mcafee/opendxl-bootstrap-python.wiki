@@ -142,3 +142,4 @@ setup.py
 | \<app-name\> |  |  |
 |  | \_\_init\_\_.py  |  |
 |  | \_\_main\_\_.py  |  |
+|  | app.py | |
