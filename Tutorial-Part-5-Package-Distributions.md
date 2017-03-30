@@ -37,3 +37,6 @@ creating 'E:\work\dxl\opendxl-bootstrap-python\app\dist\myapp-python-dist-config
 ```
 
 Running the distribution script for the application resulted in the following:
+* Test
+* This
+* Now
