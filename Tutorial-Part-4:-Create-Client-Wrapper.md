@@ -335,4 +335,4 @@ The output above contains the response for each of the four invocations of the G
 
 In summary, the client wrapper has reduced the approximately eight lines of code required to make a Geolocation DXL service invocation to one. Additionally, the users of this client are not exposed to the lower-level details of Geolocation service-specific DXL topics and message formats. 
 
-[Continue to next step, Packaging for distribution](Tutorial-Part-5-Package-Distributions)
+[Continue to next step, Packaging for distribution](Tutorial-Part-5%3A-Package-Distributions)
