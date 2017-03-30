@@ -41,3 +41,4 @@ The distribution script for the application performed the following actions:
 * The documentation for the application was generated and placed in the `doc` sub-directory of the distribution directory.
 * The sample and its associated configuration files were copied into the `sample` sub-directory of the distribution directory.
 * The application libraries were created (.zip, .egg, .whl) and placed into the `lib` sub-directory of the distribution directory.
+* The configuration files for the application were copied into the `config` sub-directory of the distribution directory.
