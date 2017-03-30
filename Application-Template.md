@@ -139,7 +139,7 @@ setup.py
 
 | Directory | Name | Description |
 | ----------|------|-------------|
-| \<root\> | |
+| \\ | |
 | | clean.py | |
 | | dist.py | |
 | | Dockerfile | |
@@ -154,16 +154,16 @@ setup.py
 |  | app.py | |
 |  | eventhandlers.py | |
 |  | requesthandlers.py | |
-| config\\ | |
+| \\config\\ | |
 | | \<app-name\>.config | |
 | | \<app-name\>.config.dist | |
 | | dxlclient.config | |
 | | dxlclient.config.dist | |
 | | logging.config | |
 | | logging.config.dist | |
-| doc\\ | |
+| \\doc\\ | |
 | | conf.py | |
-| doc\\sdk\\ | |
+| \\doc\\sdk\\ | |
 | | README.html | |
 | | index.rst | |
 | | ... | |
