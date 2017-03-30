@@ -19,19 +19,12 @@ To create the application distribution files, execute the following command from
 The output should appear similar to the following:
 
 ```
-Starting clean.
-Cleaning directory: E:\work\dxl\opendxl-bootstrap-python\app\config
-Cleaning directory: E:\work\dxl\opendxl-bootstrap-python\app\sample
-Cleaning .pyc files
 Starting dist.
 Making dist directory: E:\work\dxl\opendxl-bootstrap-python\app\dist
 Calling sphinx-apidoc
-Creating file E:\work\dxl\opendxl-bootstrap-python\app\dist\doctmp\myapp.app.rst.
-
 ...
 
 Making dist config zip
-
 creating 'E:\work\dxl\opendxl-bootstrap-python\app\dist\myapp-python-dist-config-0.0.0.zip' and adding '.' to it
 adding 'dxlclient.config'
 adding 'logging.config'
