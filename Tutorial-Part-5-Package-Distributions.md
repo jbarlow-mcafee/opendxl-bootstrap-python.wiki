@@ -10,14 +10,11 @@ The previous portions of this tutorial walked through the steps necessary to cre
 
 In this step the redistributable packages for the application that exposes the Geolocation service will be created. 
 
-### Change to the application directory
-
-Change to the root of the application directory:
-
-`cd opendxl-geolocation\app`
-
 ### Create Distribution
 
-Execute the following command to create the application distribution files:
+To create the application distribution files, execute the following command from within the application directory (opendxl-geolocation\app):
 
 `python dist.py`
+
+The output should appear similar to the following:
+
