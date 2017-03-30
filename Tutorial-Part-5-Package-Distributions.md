@@ -13,4 +13,4 @@ In this step the redistributable package containing the application that exposes
 ### Change to the application directory
 
 
-`cd app`
+`cd opendxl-geolocation\app`
