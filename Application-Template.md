@@ -146,3 +146,9 @@ setup.py
 |  | eventhandlers.py | |
 |  | requesthandlers.py | |
 | config | |
+| | \<app-name\>.config | |
+| | \<app-name\>.config.dist | |
+| | dxlclient.config | |
+| | dxlclient.config.dist | |
+| | logging.config | |
+| | logging.config.dist | |
