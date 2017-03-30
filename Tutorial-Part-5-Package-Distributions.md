@@ -5,3 +5,5 @@ The previous portions of this tutorial walked through the steps necessary to cre
 > To install Sphinx, run the following command:
 >
 > `pip install sphinx`
+
+## Create Application Distribution
