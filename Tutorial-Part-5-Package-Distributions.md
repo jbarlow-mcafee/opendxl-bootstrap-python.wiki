@@ -8,4 +8,10 @@ The previous portions of this tutorial walked through the steps necessary to cre
 
 ## Create Application Distribution
 
-In this 
+In this step the redistributable package containing the application that exposes the Geolocation service will be created. 
+
+### Change to the application directory
+
+At this point change to the generated application directory:
+
+`cd app`
