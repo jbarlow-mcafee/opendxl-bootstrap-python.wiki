@@ -37,7 +37,7 @@ creating 'E:\work\dxl\opendxl-bootstrap-python\app\dist\myapp-python-dist-config
 ```
 
 The distribution script for the application performed the following actions:
-* The application directory and file structure is cleaned. This will result in any changes to the configuration and sample configuration files being reverted to the values in the associated `.dist` files. Also, any extra files found in the configuration and sample configuration directories will be removed. 
+* The application directory and file structure is cleaned. This will result in any changes to the configuration and sample configuration files being reverted to the values in the associated `.dist` files. Also, any extra files found in the configuration and sample configuration directories will be removed. This cleaning is done to prevent private configuration settings and files being included in the distribution. 
 * The distribution directory was created (`app\dist`).
 * The documentation for the application was generated (from `app\doc`) and placed in the `doc` sub-directory of the distribution directory.
 * The sample and its associated configuration files (from `app\sample`) were copied into the `sample` sub-directory of the distribution directory.
