@@ -139,13 +139,13 @@ setup.py
 
 | Directory | Name | Description |
 | ----------|------|-------------|
-| \<app-name\> |  |  |
+| \<app-name\>\\ |  |  |
 |  | \_\_init\_\_.py  |  |
 |  | \_\_main\_\_.py  |  |
 |  | app.py | |
 |  | eventhandlers.py | |
 |  | requesthandlers.py | |
-| config | |
+| config\\ | |
 | | \<app-name\>.config | |
 | | \<app-name\>.config.dist | |
 | | dxlclient.config | |
