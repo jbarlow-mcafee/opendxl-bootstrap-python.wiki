@@ -139,6 +139,6 @@ setup.py
 
 | Directory | Name | Description |
 | ----------|------|-------------|
-| <app-name>\|  |  |
-| <app-name>\| __init__.py  |  |
+| <app-name>\ |  |  |
+| <app-name>\ | __init__.py  |  |
 
