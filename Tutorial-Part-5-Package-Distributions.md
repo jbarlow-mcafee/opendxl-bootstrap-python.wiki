@@ -12,6 +12,6 @@ In this step the redistributable package containing the application that exposes
 
 ### Change to the application directory
 
-At this point change to the generated application directory:
+The first step is to change to the application directory:
 
 `cd app`
