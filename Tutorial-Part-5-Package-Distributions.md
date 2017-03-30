@@ -22,6 +22,7 @@ The output should appear similar to the following:
 Starting dist.
 Making dist directory: E:\work\dxl\opendxl-bootstrap-python\app\dist
 Calling sphinx-apidoc
+
 ...
 
 Making dist config zip
