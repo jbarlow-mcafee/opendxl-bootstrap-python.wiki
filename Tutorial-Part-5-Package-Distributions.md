@@ -42,4 +42,4 @@ The distribution script for the application performed the following actions:
 * The sample and its associated configuration files (from `app\sample`) were copied into the `sample` sub-directory of the distribution directory.
 * The application libraries were created (.zip, .egg, .whl) and placed into the `lib` sub-directory of the distribution directory.
 * The configuration files for the application (from `app\config`) were copied into the `config` sub-directory of the distribution directory.
-* The `README.html` file from the `doc\sdk` directory is copied into the root of the distribution directory.
+* The `README.html` file from the `doc\sdk` directory was copied into the root of the distribution directory.
