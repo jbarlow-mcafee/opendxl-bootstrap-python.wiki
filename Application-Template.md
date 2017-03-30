@@ -167,4 +167,9 @@ setup.py
 | | README.html | |
 | | index.rst | |
 | | ... | |
-    
+| \\sample\\ | | |
+| | common.py | |
+| | dxlclient.config | |
+| | dxlclient.config.dist | |
+| \\sample\\basic\\ | |
+| | basic_sample.py | |
