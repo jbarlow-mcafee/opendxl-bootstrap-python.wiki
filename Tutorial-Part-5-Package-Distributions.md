@@ -44,4 +44,5 @@ The distribution script for the application performed the following actions:
 * The configuration files for the application (from `app\config`) were copied into the `config` sub-directory of the distribution directory.
 * The `README.html` file from the `doc\sdk` directory was copied into the root of the distribution directory.
 * The distribution file `<app-name>-python-dist-<version>.zip` was created and includes the generated documentation, samples, libraries, configuration files, and README files for the application. 
+
   This distribution file contains all of the components necessary to install and run the application along with the documentation which includes installation and usage instructions.
