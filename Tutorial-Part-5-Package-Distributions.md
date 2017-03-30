@@ -38,5 +38,5 @@ creating 'E:\work\dxl\opendxl-bootstrap-python\app\dist\myapp-python-dist-config
 
 The distribution script for the application performed the following actions:
 * A distribution directory was created (`app\dist`)
-* The documentation for the application was generated and placed in the `app\dist\doc` directory.
+* The documentation for the application was generated and placed in the `doc` sub-directory of the distribution directory.
 * Now
