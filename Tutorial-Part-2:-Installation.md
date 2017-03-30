@@ -7,4 +7,4 @@ This step walks through the installation of the OpenDXL Bootstrap application.
 
     ``pip install dxlbootstrap-<version>-py2.7-none-any.whl``
 
-[Continue to next step, Creating the application](Tutorial-Part-3-Create-Application)
+[Continue to next step, Creating the application](Tutorial-Part-3%3A-Create-Application)
