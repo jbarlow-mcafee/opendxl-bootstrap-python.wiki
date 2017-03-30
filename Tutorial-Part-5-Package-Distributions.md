@@ -15,3 +15,9 @@ In this step the redistributable package containing the application that exposes
 Change to the root of the application directory:
 
 `cd opendxl-geolocation\app`
+
+### Create Distribution
+
+Execute the following command to create the application distribution files:
+
+`python dist.py`
