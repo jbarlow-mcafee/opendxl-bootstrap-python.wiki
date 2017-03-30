@@ -140,5 +140,5 @@ setup.py
 | Directory | Name | Description |
 | ----------|------|-------------|
 | \<app-name\>\ |  |  |
-| \<app-name\>\ | __init__.py  |  |
+|  | __init__.py  |  |
 
