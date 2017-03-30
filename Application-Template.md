@@ -139,6 +139,15 @@ setup.py
 
 | Directory | Name | Description |
 | ----------|------|-------------|
+| \<root\> | |
+| | clean.py | |
+| | dist.py | |
+| | Dockerfile | |
+| | LICENSE | |
+| | MANIFEST.in | |
+| | README | |
+| | README.md | |
+| | setup.py | |
 | \<app-name\>\\ |  |  |
 |  | \_\_init\_\_.py  |  |
 |  | \_\_main\_\_.py  |  |
