@@ -64,6 +64,7 @@ sample\
         basic_sample.py
     common.py
     dxlclient.config    
+    dxlclient.config.dist
 dist.py
 LICENSE
 MANIFEST.in
