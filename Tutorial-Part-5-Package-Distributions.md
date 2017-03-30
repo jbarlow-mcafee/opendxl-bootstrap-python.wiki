@@ -1,0 +1,1 @@
+The previous portions of this tutorial walked through the steps necessary to create an application and an associated client that expose Geolocation lookup functionality to the DXL fabric via a DXL service.
