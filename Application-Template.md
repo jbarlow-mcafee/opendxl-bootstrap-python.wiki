@@ -152,3 +152,10 @@ setup.py
 | | dxlclient.config.dist | |
 | | logging.config | |
 | | logging.config.dist | |
+| doc\\ | |
+| | conf.py | |
+| doc\\sdk\\ | |
+| | README.html | |
+| | index.rst | |
+| | ... | |
+    
