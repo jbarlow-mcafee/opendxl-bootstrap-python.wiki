@@ -12,7 +12,7 @@ In this step the redistributable packages for the application that exposes the G
 
 ### Create Distribution
 
-To create the application distribution files, execute the following command from within the application directory (opendxl-geolocation\app):
+To create the application distribution files, execute the following command from within the application directory (`opendxl-geolocation\app`):
 
 `python dist.py`
 
