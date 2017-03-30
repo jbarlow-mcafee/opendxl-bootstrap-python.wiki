@@ -1,1 +1,1 @@
-The previous portions of this tutorial walked through the steps necessary to create an application and an associated client that expose Geolocation lookup functionality to the DXL fabric via a DXL service.
+The previous portions of this tutorial walked through the steps necessary to create an application and an associated client that expose Geolocation lookup functionality to the DXL fabric. This portion of the tutorial walks through the steps necessary to package and distribute these components for use by others. 
