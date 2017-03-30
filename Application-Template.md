@@ -110,8 +110,11 @@ Each of these files and directories are described in detail below.
     requesthandlers.py (if request handlers are defined in configuration)
 config\
     <app-name>.config    
+    <app-name>.config.dist
     dxlclient.config
+    dxlclient.config.dist
     logging.config
+    logging.config.dist
 doc\
     sdk\
         README.html
@@ -123,6 +126,7 @@ sample\
         basic_sample.py
     common.py
     dxlclient.config    
+    dxlclient.config.dist
 dist.py
 Dockerfile
 LICENSE
