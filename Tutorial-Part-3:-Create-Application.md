@@ -259,4 +259,4 @@ Response for geolocation_service_hostlookup: '{"ip":"161.69.29.243","country_cod
 
 As shown above, the response is received in JSON format and includes the Geolocation information for ``mcafee.com``.
 
-[Continue to next step, Creating the client wrapper](Tutorial-Part-4-Create-Client-Wrapper)
+[Continue to next step, Creating the client wrapper](Tutorial-Part-4%3A-Create-Client-Wrapper)
