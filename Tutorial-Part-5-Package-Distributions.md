@@ -25,11 +25,13 @@ Calling sphinx-apidoc
 
 ...
 
+Making dist zip
+creating 'E:\work\dxl\opendxl-bootstrap-python\app\dist\myapp-python-dist-0.0.0.zip'
+
+...
+
 Making dist config zip
-creating 'E:\work\dxl\opendxl-bootstrap-python\app\dist\myapp-python-dist-config-0.0.0.zip' and adding '.' to it
-adding 'dxlclient.config'
-adding 'logging.config'
-adding 'myapp.config'
-Removing E:\work\dxl\opendxl-bootstrap-python\app\dist\myapp-python-dist-0.0.0
-removing 'E:\work\dxl\opendxl-bootstrap-python\app\dist\myapp-python-dist-0.0.0' (and everything under it)
+creating 'E:\work\dxl\opendxl-bootstrap-python\app\dist\myapp-python-dist-config-0.0.0.zip'
+
+...
 ```
