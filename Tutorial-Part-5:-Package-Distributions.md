@@ -80,8 +80,7 @@ The distribution script for the client performed the following actions:
 * The documentation for the client was generated (from `client\doc`) and placed in the `doc` sub-directory of the distribution directory.
 * The sample and its associated configuration files (from `client\sample`) were copied into the `sample` sub-directory of the distribution directory.
 * The client libraries were created (.zip, .egg, .whl) and placed into the `lib` sub-directory of the distribution directory.
-* The `README.html` file from the `doc\sdk` directory was copied into the root of the distribution directory.
-* The distribution file `<app-name>-python-dist-<version>.zip` was created and includes the generated documentation, samples, libraries, configuration files, and README files for the application. _This distribution file contains all of the components necessary to install and run the application along with documentation providing installation and usage instructions_.
-* The distribution file `<app-name>-python-dist-config-<version>.zip` was created and only includes the configuration files for the application. This distribution file is useful in scenarios where the application is installed by means other than the full distribution (via a Docker image, PyPI, etc.).
+* The `README.html` file from the `client\doc\sdk` directory was copied into the root of the distribution directory.
+* The distribution file `<client-name>-python-dist-<version>.zip` was created and includes the generated documentation, samples, libraries, and README files for the client. _This distribution file contains all of the components necessary to install the client along with documentation providing installation and usage instructions_.
 
-At this point, the distribution file `<app-name>-python-dist-<version>.zip` can be distributed which contains the application libraries and documentation including installation and usage instructions.
+At this point, the distribution file `<client-name>-python-dist-<version>.zip` can be distributed which contains the client libraries and documentation including installation and usage instructions.
