@@ -173,3 +173,7 @@ Each of the files and directories listed above are described in detail below.
 | | dxlclient.config.dist | |
 | \\sample\\basic\\ | |
 | | basic_sample.py | |
+
+# Clean Script (`clean.py`)
+
+# Distribution Script (`dist.py`)
