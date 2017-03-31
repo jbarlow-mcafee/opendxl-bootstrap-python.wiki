@@ -135,7 +135,7 @@ README.md
 setup.py
 ```
 
-Each of these files and directories listed above are described in detail below.
+Each of the files and directories listed above are described in detail below.
 
 | Directory | Name | Description |
 | ----------|------|-------------|
