@@ -146,7 +146,7 @@ Each of the files and directories listed above are described in detail below.
 | | LICENSE | License information for the application. This file should be updated to include license information related to the application. |
 | | MANIFEST.in | This file is used to generate the `MANIFEST` file that contains the list of files that will be included in the Python application package. By default the manifest includes the `LICENSE` file. |
 | | README | README information that is included with the Python application package. This file should be updated to include application-specific information. |
-| | README.md | README information that is typically used to describe a repository that contains the application such as [GitHub](https://github.com). This file should be updated to include application-specific information. |
+| | README.md | README information that is typically used to describe a repository that contains the application source code such as [GitHub](https://github.com). This file should be updated to include application-specific information. |
 | | setup.py | |
 | \\<app-name\>\\ |  |  |
 |  | \_\_init\_\_.py  |  |
