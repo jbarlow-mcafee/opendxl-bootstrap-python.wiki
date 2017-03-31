@@ -63,18 +63,13 @@ The output should appear similar to the following:
 
 ```
 Starting dist.
-Making dist directory: E:\work\opendxl-bootstrap-python\app\dist
+Making dist directory: opendxl-geolocation\client\dist
 Calling sphinx-apidoc
 
-...
+... 
 
 Making dist zip
-creating 'E:\work\opendxl-bootstrap-python\app\dist\myapp-python-dist-0.0.0.zip'
-
-...
-
-Making dist config zip
-creating 'E:\work\opendxl-bootstrap-python\app\dist\myapp-python-dist-config-0.0.0.zip'
+creating 'opendxl-geolocation\client\dist\geolocationclient-python-dist-0.0.0.zip'
 
 ...
 ```
