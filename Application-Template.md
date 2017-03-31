@@ -143,7 +143,7 @@ Each of the files and directories listed above are described in detail below.
 | | clean.py | The `clean.py` script cleans the application directory and file structure. This will result in any changes to the configuration and sample configuration files being reverted to the values in the associated `.dist` files. Also, any extra files found in the configuration and sample configuration directories will be removed. See the [Clean Script](#clean-script-cleanpy) section for detailed information regarding this script. |
 | | dist.py | The `dist.py` script creates redistributable packages for the application. The first step this script performs is invoking the `clean.py` script (see [Clean Script](#clean-script-cleanpy)). See the [Distribution Script](#distribution-script-distpy) section for detailed information regarding this script. |
 | | Dockerfile | [Dockerfile](https://docs.docker.com/engine/reference/builder/) that builds an image containing the application. The contents of this file also includes instructions for passing application configuration information to a container based on the image. |
-| | LICENSE | License information for the application. This file should be updated to include any license information related to the application. |
+| | LICENSE | License information for the application. This file should be updated to include license information related to the application. |
 | | MANIFEST.in | |
 | | README | |
 | | README.md | |
