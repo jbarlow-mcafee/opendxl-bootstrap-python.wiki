@@ -55,7 +55,7 @@ In this step the redistributable package for the client that is used to access t
 
 ### Create Distribution
 
-To create the client distribution files, execute the following command from within the client directory (`opendxl-geolocation\client`):
+To create the client distribution, execute the following command from within the client directory (`opendxl-geolocation\client`):
 
 `python dist.py`
 
