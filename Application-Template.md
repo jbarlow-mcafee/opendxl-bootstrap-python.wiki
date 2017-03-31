@@ -144,7 +144,7 @@ Each of the files and directories listed above are described in detail below.
 | | dist.py | The `dist.py` script creates redistributable packages for the application. The first step this script performs is invoking the `clean.py` script (see [Clean Script](#clean-script-cleanpy)). See the [Distribution Script](#distribution-script-distpy) section for detailed information regarding this script. |
 | | Dockerfile | [Dockerfile](https://docs.docker.com/engine/reference/builder/) that builds an image containing the application. The contents of this file also includes instructions for passing application configuration information to a container based on the image. |
 | | LICENSE | License information for the application. This file should be updated to include license information related to the application. |
-| | MANIFEST.in | |
+| | MANIFEST.in | This file is used to generate the `MANIFEST` file that contains the list of files that will be included in the application package. By default the manifest includes the `LICENSE` file. |
 | | README | |
 | | README.md | |
 | | setup.py | |
