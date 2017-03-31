@@ -43,7 +43,7 @@ The distribution script for the application performed the following actions:
 * The sample and its associated configuration files (from `app\sample`) were copied into the `sample` sub-directory of the distribution directory.
 * The application libraries were created (.zip, .egg, .whl) and placed into the `lib` sub-directory of the distribution directory.
 * The configuration files for the application (from `app\config`) were copied into the `config` sub-directory of the distribution directory.
-* The `README.html` file from the `doc\sdk` directory was copied into the root of the distribution directory.
+* The `README.html` file from the `app\doc\sdk` directory was copied into the root of the distribution directory.
 * The distribution file `<app-name>-python-dist-<version>.zip` was created and includes the generated documentation, samples, libraries, configuration files, and README files for the application. _This distribution file contains all of the components necessary to install and run the application along with documentation providing installation and usage instructions_.
 * The distribution file `<app-name>-python-dist-config-<version>.zip` was created and only includes the configuration files for the application. This distribution file is useful in scenarios where the application is installed by means other than the full distribution (via a Docker image, PyPI, etc.).
 
