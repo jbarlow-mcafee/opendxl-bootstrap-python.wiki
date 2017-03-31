@@ -174,6 +174,6 @@ Each of the files and directories listed above are described in detail below.
 | \\sample\\basic\\ | |
 | | basic_sample.py | |
 
-# Clean Script (`clean.py`)
+## Clean Script (`clean.py`)
 
-# Distribution Script (`dist.py`)
+## Distribution Script (`dist.py`)
