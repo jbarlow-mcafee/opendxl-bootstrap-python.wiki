@@ -150,7 +150,7 @@ Each of the files and directories listed above are described in detail below.
 | | setup.py | The setup script that is primarily used for building, distributing, and installing the application. |
 | \\<app-name\>\\ |  | This directory is the application package that contains the generated application modules. |
 |  | \_\_init\_\_.py  | Initialization file for the application package. This file contains the version number for the application. The `__version__` value should be updated to reflect the current version of the application. |
-|  | \_\_main\_\_.py  |  |
+|  | \_\_main\_\_.py  | This file is the "main" entry point for the generated application. When the application is executed, this code in this file is responsible for configuring logging, parsing the command line arguments, and launching the application.  |
 |  | app.py | |
 |  | eventhandlers.py | |
 |  | requesthandlers.py | |
