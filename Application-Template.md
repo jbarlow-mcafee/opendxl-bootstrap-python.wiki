@@ -166,7 +166,7 @@ Each of the files and directories listed above are described in detail below.
 | \\doc\\sdk\\ | | Directory containing source files for end-user application documentation. |
 | | README.html | HTML-based `README` file that will be copied to the root of the application distribution file (`<app-name>-python-dist-<version>.zip`) when the [distribution script](#distribution-script-distpy) is executed. |
 | | index.rst | The root (or main) documentation file written in [reStructuredText](http://www.sphinx-doc.org/en/stable/rest.html). This file should provide links to the other documentation files. |
-| | ... | Several other documentation files are provided in the generated application including an overview, installation and usage instructions, instructions for running samples, etc. All of these files are written in [reStructuredText](http://www.sphinx-doc.org/en/stable/rest.html). |
+| | ... | Several other documentation files are provided in the generated application including an overview of the application, installation and usage instructions, instructions for running samples, etc. All of these files are written in [reStructuredText](http://www.sphinx-doc.org/en/stable/rest.html). |
 | \\sample\\ | | |
 | | common.py | |
 | | dxlclient.config | |
