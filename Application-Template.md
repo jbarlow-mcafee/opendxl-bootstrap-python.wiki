@@ -177,3 +177,5 @@ Each of the files and directories listed above are described in detail below.
 ## Clean Script (`clean.py`)
 
 ## Distribution Script (`dist.py`)
+
+This distribution script generates the redistributable packages for the application that can be distributed for use by others.
