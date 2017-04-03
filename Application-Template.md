@@ -158,7 +158,7 @@ Each of the files and directories listed above are described in detail below.
 | | \<app-name\>.config | "Working" version of the application configuration file (see `.dist` file below). This file may be edited to allow for in-place testing of the application (see use in [Tutorial](Tutorial-Part-1%3A-Overview)). However, running the [clean](#clean-script-cleanpy) or [distribution](#distribution-script-distpy) scripts will revert the values in this file to those contained in the  `<app-name>.config.dist` file. |
 | | \<app-name\>.config.dist | Configuration file that contains settings specific to the application. _This file should be updated to include settings that allow users to configure the application_. This is the application configuration file that will be included in the redistributable packages generated via the [distribution script](#distribution-script-distpy). |
 | | dxlclient.config | "Working" version of the DXL client configuration file (see .dist file below). This file may be edited to allow for in-place testing of the application (see use in [Tutorial](Tutorial-Part-1%3A-Overview)). However, running the [clean](#clean-script-cleanpy) or [distribution](#distribution-script-distpy) scripts will revert the values in this file to those contained in the `dxlclient.config.dist` file. |
-| | dxlclient.config.dist | |
+| | dxlclient.config.dist | Configuration file that contains settings for configuring the DXL client to connect to the DXL fabric. This is the DXL client configuration file that will be included in the redistributable packages generated via the [distribution script](#distribution-script-distpy).|
 | | logging.config | |
 | | logging.config.dist | |
 | \\doc\\ | |
