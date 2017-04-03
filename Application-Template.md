@@ -169,7 +169,7 @@ Each of the files and directories listed above are described in detail below.
 | | ... | Several other documentation files are provided in the generated application including an overview of the application, installation and usage instructions, instructions for running samples, etc. All of these files are written in [reStructuredText](http://www.sphinx-doc.org/en/stable/rest.html). |
 | \\sample\\ | | |
 | | common.py | The `common` module that is shared between the samples for the application. This module contains code to initialize logging and the location of the DXL client configuration to use for the samples.  |
-| | dxlclient.config | "Working" version of the DXL client configuration file (see .dist file below) for the samples. This file may be edited to allow for in-place testing of the application samples (see use in Tutorial). However, running the clean or distribution scripts will revert the values in this file to those contained in the samples `dxlclient.config.dist` file. |
+| | dxlclient.config | "Working" version of the DXL client configuration file (see .dist file below) for the samples. This file may be edited to allow for in-place testing of the application samples (see use in Tutorial).  However, running the [clean](#clean-script-cleanpy) or [distribution](#distribution-script-distpy) scripts will revert the values in this file to those contained in the samples' `dxlclient.config.dist` file. |
 | | dxlclient.config.dist | 
 | \\sample\\basic\\ | |
 | | basic_sample.py | |
