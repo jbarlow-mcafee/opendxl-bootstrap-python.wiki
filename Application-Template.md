@@ -170,7 +170,7 @@ Each of the files and directories listed above are described in detail below.
 | \\sample\\ | | This directory contains the samples for the application. These samples will be included in the  application distribution file (`<app-name>-python-dist-<version>.zip`) when the [distribution script](#distribution-script-distpy) is executed.  |
 | | common.py | The `common` module that is shared between the samples for the application. This module contains code to initialize logging and the location of the DXL client configuration to use in the samples.  |
 | | dxlclient.config | "Working" version of the DXL client configuration file (see .dist file below) for the samples. This file may be edited to allow for in-place testing of the application samples (see use in [Tutorial](Tutorial-Part-1%3A-Overview)).  However, running the [clean](#clean-script-cleanpy) or [distribution](#distribution-script-distpy) scripts will revert the values in this file to those contained in the samples' `dxlclient.config.dist` file. |
-| | dxlclient.config.dist | 
+| | dxlclient.config.dist | Configuration file that contains settings for configuring the DXL client to connect to the DXL fabric in the samples. This is the DXL client configuration file for the samples that will be included in the redistributable packages generated via the [distribution script](#distribution-script-distpy). | 
 | \\sample\\basic\\ | |
 | | basic_sample.py | |
 
