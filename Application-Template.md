@@ -180,6 +180,10 @@ Each of the files and directories listed above are described in detail below.
 
 This script generates redistributable packages of the application for use by others.
 
+To run the script, perform the following from the root of the generated application:
+
+`python dist.py`
+
 The distribution script for the application performs the following actions:
 * The application directory and file structure is cleaned (see [clean script](#clean-script-cleanpy)). This will result in any changes to the "working" configuration and sample configuration files being reverted to the values in the associated `.dist` files. Also, any extra files found in the configuration and sample configuration directories will be removed. _This cleaning is done to prevent private configuration settings and files from being included in the distribution_. 
 * The distribution directory is created (`app\dist`).
