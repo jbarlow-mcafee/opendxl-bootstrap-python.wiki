@@ -156,7 +156,7 @@ Each of the files and directories listed above are described in detail below.
 |  | requesthandlers.py | The `requesthandlers` module contains the generated request handler callback classes. A unique callback class will be generated for each of the request handlers defined via the `requestHandlers` property  for each service defined in the `application-template` configuration file. |
 | \\config\\ | | The directory containing the configuration files for the application. |
 | | \<app-name\>.config | "Working" version of the application configuration file (see `.dist` file below). |
-| | \<app-name\>.config.dist | Configuration file that contains settings specific to the application. _This file should be updated to include settings that allow users to configure the application_. This is the "distribution" configuration file that will be included in the distributables generated via the [distribution script](#Distribution-Script). |
+| | \<app-name\>.config.dist | Configuration file that contains settings specific to the application. _This file should be updated to include settings that allow users to configure the application_. This is the "distribution" configuration file that will be included in the distributables generated via the [distribution script](#distribution-script-distpy). |
 | | dxlclient.config | |
 | | dxlclient.config.dist | |
 | | logging.config | |
