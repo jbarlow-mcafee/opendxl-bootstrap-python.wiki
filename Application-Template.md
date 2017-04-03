@@ -153,7 +153,7 @@ Each of the files and directories listed above are described in detail below.
 |  | \_\_main\_\_.py  | This module is the "main" entry point for the generated application. When the application is executed, the code in this file is responsible for configuring logging, parsing the command line arguments, and launching the application.  |
 |  | app.py | The `application` module that contains the generated main application class.  The application class contains several callbacks that will be invoked during the application lifecycle (`on_load_configuration`, `on_register_event_handlers`, `on_register_services`, etc.). The main application class derives the `Application` base class which is a part of the OpenDXL Bootstrap library. For complete information regarding the `Application` base class see [this page](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/baseapplication.html).|
 |  | eventhandlers.py | The `eventhandlers` module contains the generated event handler callback classes. A unique callback class will be generated for each of the event handlers defined via the `eventHandlers` property of the `application-template` configuration file.  |
-|  | requesthandlers.py | |
+|  | requesthandlers.py | The `requesthandlers` module contains the generated request handler callback classes. A unique callback class will be generated for each of the request handlers defined via the `requestHandlers` property  for each service defined in the `application-template` configuration file. |
 | \\config\\ | |
 | | \<app-name\>.config | |
 | | \<app-name\>.config.dist | |
