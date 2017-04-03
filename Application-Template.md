@@ -168,7 +168,7 @@ Each of the files and directories listed above are described in detail below.
 | | index.rst | The root (or main) documentation file written in [reStructuredText](http://www.sphinx-doc.org/en/stable/rest.html). This file should provide links to the other documentation files. |
 | | ... | Several other documentation files are provided in the generated application including an overview of the application, installation and usage instructions, instructions for running samples, etc. All of these files are written in [reStructuredText](http://www.sphinx-doc.org/en/stable/rest.html). |
 | \\sample\\ | | |
-| | common.py | |
+| | common.py | The `common` module that is shared between the samples for the application. This module contains code to initialize logging and the location of the DXL client configuration to use for the samples.  |
 | | dxlclient.config | |
 | | dxlclient.config.dist | |
 | \\sample\\basic\\ | |
