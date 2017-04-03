@@ -148,8 +148,8 @@ Each of the files and directories listed above are described in detail below.
 | | README | README information that is included with the Python application package. _This file should be updated to include application-specific information_. |
 | | README.md | README information that is typically used to describe a repository that contains the application source code such as [GitHub](https://github.com). _This file should be updated to include application-specific information_. |
 | | setup.py | The setup script that is primarily used for building, distributing, and installing the application. |
-| \\<app-name\>\\ |  | This directory is the Python package that contains the generated application modules. |
-|  | \_\_init\_\_.py  |  |
+| \\<app-name\>\\ |  | This directory is the application package that contains the generated application modules. |
+|  | \_\_init\_\_.py  | Initialization file for the application package. This file contains the version number for the application. The `__version__` value should be updated to reflect the current version of the application. |
 |  | \_\_main\_\_.py  |  |
 |  | app.py | |
 |  | eventhandlers.py | |
