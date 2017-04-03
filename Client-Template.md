@@ -18,7 +18,7 @@ The configuration file required to generate an "client" using the `client-templa
 
 ## Example
 
-The following is an example of a valid `application-template` configuration file.
+The following is an example of a valid `client-template` configuration file.
 
 ```
 [Client]
@@ -95,7 +95,7 @@ Each of these files and directories are described in detail below.
 | | ... | Several other documentation files are provided in the generated client including an overview of the client, installation and usage instructions, instructions for running samples, etc. All of these files are written in [reStructuredText](http://www.sphinx-doc.org/en/stable/rest.html). |
 | \\sample\\ | | This directory contains the samples for the client. These samples will be included in the client distribution file (`<client-name>-python-dist-<version>.zip`) when the [distribution script](#distribution-script-distpy) is executed.  |
 | | common.py | The `common` module that is shared between the samples for the client. This module contains code to initialize logging and the location of the DXL client configuration to use in the samples.  |
-| | dxlclient.config | "Working" version of the DXL client configuration file (see .dist file below) for the samples. This file may be edited to allow for in-place testing of the application samples (see use in [Tutorial](Tutorial-Part-1%3A-Overview)).  However, running the [clean](#clean-script-cleanpy) or [distribution](#distribution-script-distpy) scripts will revert the values in this file to those contained in the samples' `dxlclient.config.dist` file. |
-| | dxlclient.config.dist | Configuration file that contains settings for configuring the DXL client to connect to the DXL fabric in the samples. This is the DXL client configuration file for the samples that will be included in the application distribution file (`<app-name>-python-dist-<version>.zip`) generated via the [distribution script](#distribution-script-distpy). | 
+| | dxlclient.config | "Working" version of the DXL client configuration file (see .dist file below) for the samples. This file may be edited to allow for in-place testing of the client samples (see use in [Tutorial](Tutorial-Part-1%3A-Overview)).  However, running the [clean](#clean-script-cleanpy) or [distribution](#distribution-script-distpy) scripts will revert the values in this file to those contained in the samples' `dxlclient.config.dist` file. |
+| | dxlclient.config.dist | Configuration file that contains settings for configuring the DXL client to connect to the DXL fabric in the samples. This is the DXL client configuration file for the samples that will be included in the client distribution file (`<client-name>-python-dist-<version>.zip`) generated via the [distribution script](#distribution-script-distpy). | 
 | \\sample\\basic\\ | | Directory containing "basic" samples for the client. |
 | | basic_sample.py | The "basic" sample that is generated for the client. By default, this client will invoke the example method of the client (if the `includeExampleMethod` was set to `Yes` in the `client-template` configuration file when generating the client). |
