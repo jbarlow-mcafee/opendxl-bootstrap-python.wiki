@@ -180,7 +180,7 @@ Each of the files and directories listed above are described in detail below.
 
 This script generates redistributable packages of the application for use by others.
 
-To run the script, perform the following from the root of the generated application:
+To run the script, execute the following command from the root of the generated application:
 
 `python dist.py`
 
