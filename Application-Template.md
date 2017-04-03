@@ -179,3 +179,16 @@ Each of the files and directories listed above are described in detail below.
 ## Distribution Script (`dist.py`)
 
 This distribution script generates the redistributable packages for the application that can be distributed for use by others.
+
+The distribution script for the application performs the following actions:
+* The application directory and file structure is cleaned (see [clean script](#clean-script-cleanpy)). This will result in any changes to the "working" configuration and sample configuration files being reverted to the values in the associated `.dist` files. Also, any extra files found in the configuration and sample configuration directories will be removed. _This cleaning is done to prevent private configuration settings and files from being included in the distribution_. 
+* The distribution directory is created (`app\dist`).
+* The documentation for the application is generated (from `app\doc`) and placed in the `doc` sub-directory of the distribution directory.
+* The sample and its associated configuration files (from `app\sample`) are copied into the `sample` sub-directory of the distribution directory.
+* The application libraries are created (.zip, .egg, .whl) and placed into the `lib` sub-directory of the distribution directory.
+* The configuration files for the application (from `app\config`) are copied into the `config` sub-directory of the distribution directory.
+* The `README.html` file from the `app\doc\sdk` directory is copied into the root of the distribution directory.
+* The distribution file `<app-name>-python-dist-<version>.zip` is created and includes the generated documentation, samples, libraries, configuration files, and README files for the application. _This distribution file contains all of the components necessary to install and run the application along with documentation providing installation and usage instructions_.
+* The distribution file `<app-name>-python-dist-config-<version>.zip` is created and only includes the configuration files for the application. This distribution file is useful in scenarios where the application is installed by means other than the full distribution (via a Docker image, PyPI, etc.).
+
+At this point, the distribution file `<app-name>-python-dist-<version>.zip` can be distributed which contains the application libraries and documentation including installation and usage instructions.
