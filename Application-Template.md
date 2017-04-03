@@ -161,7 +161,7 @@ Each of the files and directories listed above are described in detail below.
 | | dxlclient.config.dist | Configuration file that contains settings for configuring the DXL client to connect to the DXL fabric. This is the DXL client configuration file that will be included in the redistributable packages generated via the [distribution script](#distribution-script-distpy). |
 | | logging.config | "Working" version of the logging configuration file (see .dist file below). This file may be edited to allow for in-place testing of the application. However, running the [clean](#clean-script-cleanpy) or [distribution](#distribution-script-distpy) scripts will revert the values in this file to those contained in the `logging.config.dist` file. |
 | | logging.config.dist | Configuration file that contains logging settings for the application. This is the logging configuration file that will be included in the redistributable packages generated via the [distribution script](#distribution-script-distpy). |
-| \\doc\\ | | The root documentation directory containing the source files for end-user documentation for the application. The documentation source files are written using [reStructuredText](http://www.sphinx-doc.org/en/stable/rest.html) and converted to final documentation using the [Sphinx documentation generator](http://www.sphinx-doc.org/en/stable/). 
+| \\doc\\ | | The root documentation directory containing the source files for end-user application documentation. The documentation source files are written using [reStructuredText](http://www.sphinx-doc.org/en/stable/rest.html) and converted to final documentation using the [Sphinx documentation generator](http://www.sphinx-doc.org/en/stable/). 
 | | conf.py | |
 | \\doc\\sdk\\ | |
 | | README.html | |
