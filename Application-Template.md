@@ -163,7 +163,7 @@ Each of the files and directories listed above are described in detail below.
 | | logging.config.dist | Configuration file that contains logging settings for the application. This is the logging configuration file that will be included in the redistributable packages generated via the [distribution script](#distribution-script-distpy). |
 | \\doc\\ | | The root documentation directory containing the source files for end-user application documentation. The documentation source files are written using [reStructuredText](http://www.sphinx-doc.org/en/stable/rest.html) and converted to final documentation using the [Sphinx documentation generator](http://www.sphinx-doc.org/en/stable/). 
 | | conf.py |The Sphinx build configuration file (contains configuration needed to customize Sphinx input and output behavior). |
-| \\doc\\sdk\\ | |
+| \\doc\\sdk\\ | Directory containing source files for end-user application documentation. |
 | | README.html | |
 | | index.rst | |
 | | ... | |
