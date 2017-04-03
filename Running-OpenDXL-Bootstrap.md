@@ -6,7 +6,7 @@ The arguments are detailed in the table below:
 
 | Name | Required | Description |
 | -----|----------| ------------|
-| template-name | yes | The name of the template to use for generation ("application-template", etc.) |
+| template-name | yes | The name of the template to use for generation ("application-template", etc.). Running the bootstrap application without any parameters will list the supported templates. |
 | template-configuration-file | yes | The file used to specify the settings to use for the particular generation |
 | output-directory | no | The directory in which to output the generated project (directories and related files). If not specified, defaults to the current directory. |
 
