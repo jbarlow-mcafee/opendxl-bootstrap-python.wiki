@@ -99,3 +99,33 @@ Each of these files and directories are described in detail below.
 | | dxlclient.config.dist | Configuration file that contains settings for configuring the DXL client to connect to the DXL fabric in the samples. This is the DXL client configuration file for the samples that will be included in the client distribution file (`<client-name>-python-dist-<version>.zip`) generated via the [distribution script](#distribution-script-distpy). | 
 | \\sample\\basic\\ | | Directory containing "basic" samples for the client. |
 | | basic_sample.py | The "basic" sample that is generated for the client. By default, this client will invoke the example method of the client (if the `includeExampleMethod` was set to `Yes` in the `client-template` configuration file when generating the client). |
+
+## Clean Script (`clean.py`)
+
+This script cleans the client directory and file structure. This will result in any changes to the sample configuration files being reverted to the values in the associated `.dist` files. Also, any extra files found in 
+the sample configuration directories will be removed. Finally, any compiled Python files (`.pyc`) found in the client directory structure will be removed.
+
+To run the script, execute the following command from the root of the generated client:
+
+`python clean.py`
+
+The purpose of this script is to remove any private configuration settings and files from the client structure. Thus, _this script should be executed every time the client is about to be checked into a source code repository_.
+
+## Distribution Script (`dist.py`)
+
+This script generates the redistributable package of the client for use by others.
+
+To run the script, execute the following command from the root of the generated client:
+
+`python dist.py`
+
+The distribution script for the client performs the following actions:
+* The client directory and file structure is cleaned (see [clean script](#clean-script-cleanpy)). This will result in any changes to the "working" sample configuration files being reverted to the values in the associated `.dist` files. Also, any extra files found in the sample configuration directories will be removed. _This cleaning is done to prevent private configuration settings and files from being included in the distribution_. 
+* The distribution directory is created (`client\dist`).
+* The documentation for the client is generated (from `client\doc`) and placed in the `doc` sub-directory of the distribution directory.
+* The sample and its associated configuration files (from `client\sample`) are copied into the `sample` sub-directory of the distribution directory.
+* The client libraries is created (.zip, .egg, .whl) and placed into the `lib` sub-directory of the distribution directory.
+* The `README.html` file from the `client\doc\sdk` directory is copied into the root of the distribution directory.
+* The distribution file `<client-name>-python-dist-<version>.zip` is created and includes the generated documentation, samples, libraries, and README files for the client. _This distribution file contains all of the components necessary to install the client along with documentation providing installation and usage instructions_.
+
+At this point, the distribution file `<client-name>-python-dist-<version>.zip` can be distributed which contains the client libraries and documentation including installation and usage instructions.
