@@ -164,7 +164,7 @@ Each of the files and directories listed above are described in detail below.
 | \\doc\\ | | The root documentation directory containing the source files for end-user application documentation. The documentation source files are written using [reStructuredText](http://www.sphinx-doc.org/en/stable/rest.html) and converted to final documentation using the [Sphinx documentation generator](http://www.sphinx-doc.org/en/stable/). 
 | | conf.py |The Sphinx build configuration file (contains configuration needed to customize Sphinx input and output behavior). |
 | \\doc\\sdk\\ | | Directory containing source files for end-user application documentation. |
-| | README.html | |
+| | README.html | `README` file that will be copied to the root of the application distribution file (`<app-name>-python-dist-<version>.zip`) when the [distribution script](#distribution-script-distpy) is executed. |
 | | index.rst | |
 | | ... | |
 | \\sample\\ | | |
