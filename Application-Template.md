@@ -149,9 +149,9 @@ Each of the files and directories listed above are described in detail below.
 | | README.md | README information that is typically used to describe a repository that contains the application source code such as [GitHub](https://github.com). _This file should be updated to include application-specific information_. |
 | | setup.py | The setup script that is primarily used for building, distributing, and installing the application. |
 | \\<app-name\>\\ |  | This directory is the application package that contains the generated application modules. |
-|  | \_\_init\_\_.py  | Initialization file for the application package. This file contains the version number for the application. The `__version__` value should be updated to reflect the current version of the application. |
-|  | \_\_main\_\_.py  | This file is the "main" entry point for the generated application. When the application is executed, the code in this file is responsible for configuring logging, parsing the command line arguments, and launching the application.  |
-|  | app.py | |
+|  | \_\_init\_\_.py  | Initialization module for the application package. This file contains the version number for the application. The `__version__` value should be updated to reflect the current version of the application. |
+|  | \_\_main\_\_.py  | This module is the "main" entry point for the generated application. When the application is executed, the code in this file is responsible for configuring logging, parsing the command line arguments, and launching the application.  |
+|  | app.py | The application module for the generated application. This module contains the generated application class.  The application class contains several callbacks that will be invoked during the application lifecycle (`on_load_configuration`, `on_register_event_handlers`, `on_register_services`, etc.). The main application class derives the `Application` base class which is a part of the OpenDXL Bootstrap library. For more information on the `Application` base class see [this page](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/baseapplication.html).|
 |  | eventhandlers.py | |
 |  | requesthandlers.py | |
 | \\config\\ | |
