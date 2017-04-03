@@ -183,7 +183,7 @@ To run the script, execute the following command from the root of the generated 
 
 `python clean.py`
 
-The purpose of this script is to remove any private configuration settings and files from the application structure. Thus, this script should be executed prior to checking the application into a source code repository.
+The purpose of this script is to remove any private configuration settings and files from the application structure. Thus, _this script should be executed prior to checking the application into a source code repository_.
 
 ## Distribution Script (`dist.py`)
 
