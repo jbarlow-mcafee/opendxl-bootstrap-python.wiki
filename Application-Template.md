@@ -165,7 +165,7 @@ Each of the files and directories listed above are described in detail below.
 | | conf.py |The Sphinx build configuration file (contains configuration needed to customize Sphinx input and output behavior). |
 | \\doc\\sdk\\ | | Directory containing source files for end-user application documentation. |
 | | README.html | `README` file that will be copied to the root of the application distribution file (`<app-name>-python-dist-<version>.zip`) when the [distribution script](#distribution-script-distpy) is executed. |
-| | index.rst | |
+| | index.rst | The root (or main) documentation file. This file should provide links to the other documentation files. |
 | | ... | |
 | \\sample\\ | | |
 | | common.py | |
