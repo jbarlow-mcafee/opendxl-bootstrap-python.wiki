@@ -181,6 +181,7 @@ With the following method (`host_lookup`):
 def host_lookup(self, host, out_format="dict"):
     """
     Performs Geolocation lookup for specified host
+
     :param host: The host to lookup
     :param out_format: The output format
     :return: The result of the lookup
