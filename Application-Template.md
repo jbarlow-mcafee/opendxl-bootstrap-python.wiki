@@ -217,7 +217,7 @@ At this point, the distribution file `<app-name>-python-dist-<version>.zip` can 
 
 # Example Usage
 
-The OpenDXL Bootstrap distribution contains an example "application" template configuration (`application-template.config`) which is located in the `config` directory. The example application registers a single DXL event listener and provides a DXL service with a single request handler.
+The OpenDXL Bootstrap distribution contains an example "application" template configuration (`application-template.config`) which is located in the `config` directory. The example application registers a single DXL event listener and exposes a DXL service with a single request handler.
 
 ### Generate Application
 
