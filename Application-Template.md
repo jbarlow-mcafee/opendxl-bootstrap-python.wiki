@@ -1,10 +1,10 @@
-**Contents**
-* [Overview](#Overview)
-* [Configuration File](#configuration-file)
-* [Output](#output)
-  * [Clean Script](#clean-script-cleanpy)
-  * [Distribution Script](#distribution-script-distpy)
-* [Application Base Class](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/baseapplication.html)
+* Contents
+  * [Overview](#Overview)
+  * [Configuration File](#configuration-file)
+  * [Output](#output)
+    * [Clean Script](#clean-script-cleanpy)
+    * [Distribution Script](#distribution-script-distpy)
+  * [Application Base Class](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/baseapplication.html)
 
 # Overview
 
