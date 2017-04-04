@@ -1,6 +1,6 @@
 ### Table of Contents
 
-* [Overview](#Overview)
+* [Overview](#overview)
 * [Configuration File](#configuration-file)
 * [Output](#output)
   * [Clean Script](#clean-script-cleanpy)
