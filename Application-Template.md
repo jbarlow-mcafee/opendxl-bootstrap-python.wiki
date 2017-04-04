@@ -232,3 +232,9 @@ The parameters are as follows:
 * `myapp-output`: The location to output the generated application
 
 The directory structure and files generated in the output directory (`myapp-output`) are described in detail in the [output section, above](#output).
+
+### Run Application
+
+### Run Sample
+
+### Output
