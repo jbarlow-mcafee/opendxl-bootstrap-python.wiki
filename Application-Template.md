@@ -239,7 +239,11 @@ Prior to running the generated application, the `dxlclient.config` file located 
 
 The steps to populate this configuration file are the same as those documented in the OpenDXL Python SDK, see the [OpenDXL Python SDK Samples Configuration page](https://opendxl.github.io/opendxl-client-python/pydoc/sampleconfig.html) for more information.
 
-To run the application ...
+To run the application execute the following command from within the `myapp-output` directory:
+
+`python -m myapp config`
+
+The `config` parameter is the directory that contains the application configuration which includes the `dxlclient.config` file that includes the information necessary to connect to the DXL fabric.
 
 ### Run Sample
 
