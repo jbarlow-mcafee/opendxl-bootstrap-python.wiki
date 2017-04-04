@@ -284,7 +284,7 @@ Response for service1_requesthandler1: 'service1_requesthandler1 response payloa
 ```
 The output above shows that a response message was received for the request that was sent by the sample to the service that is exposed by the generated application.
 
-The output on the generated application console should appear similar to the following:
+The output for the application should appear similar to the following:
 
 ```python
 Event received on topic: '/some/dxl/event/topic' with payload: 'eventhandler1 event payload'
