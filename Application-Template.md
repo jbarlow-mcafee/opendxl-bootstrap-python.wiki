@@ -288,8 +288,10 @@ The output above shows that a response message was received for the request that
 The output for the application should appear similar to the following:
 
 ```python
-Event received on topic: '/some/dxl/event/topic' with payload: 'eventhandler1 event payload'
-Request received on topic: '/mycompany/service/myservice/request1' with payload: 'service1_requesthandler1 request payload'
+Event received on topic: '/some/dxl/event/topic' 
+    with payload: 'eventhandler1 event payload'
+Request received on topic: '/mycompany/service/myservice/request1' 
+    with payload: 'service1_requesthandler1 request payload'
 ```
 
 The output above shows that the event sent from the sample was received by the application's event handler. Further, it shows that the request sent by the sample was received by the application service's request handler.
