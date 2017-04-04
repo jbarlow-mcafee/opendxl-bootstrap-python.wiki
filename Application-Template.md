@@ -231,4 +231,4 @@ The parameters are as follows:
 * `config\application-template.config`: The location of the configuration file that provides information about the application that is to be generated
 * `myapp-output`: The location to output the generated application
 
-The directory and files generated in the output directory (`myapp-output`) are described in detail in the [output details section, above](#output).
+The directory structure and files generated in the output directory (`myapp-output`) are described in detail in the [output section, above](#output).
