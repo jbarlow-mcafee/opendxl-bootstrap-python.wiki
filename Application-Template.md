@@ -205,7 +205,7 @@ This script generates redistributable packages of the application for use by oth
 >
 > `pip install sphinx`
 
-To run the script, execute the following command from the root of the generated application:
+To run the distribution script, execute the following command from the root of the generated application:
 
 `python dist.py`
 
