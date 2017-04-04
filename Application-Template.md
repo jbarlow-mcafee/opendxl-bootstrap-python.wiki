@@ -265,4 +265,6 @@ As shown in the output above, a DXL event callback is registered (`eventhandler1
 
 ### Run Sample
 
+The generated sample will send a DXL event to the topic that the application is listening for as well as invoking the method exposed by the application's DXL service.
+
 ### Output
