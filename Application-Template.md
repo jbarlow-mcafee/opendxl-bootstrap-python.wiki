@@ -235,7 +235,11 @@ The directory structure and files generated in the output directory (`myapp-outp
 
 ### Run Application
 
-Prior to running the generated application, the `dxlclient.config` file located in the `myapp-output\config` directory must be modified to include the information necessary to connect the application to the DXL fabric. The steps to populate this configuration file are the same as those documented in the OpenDXL Python SDK, see the [OpenDXL Python SDK Samples Configuration page](https://opendxl.github.io/opendxl-client-python/pydoc/sampleconfig.html) for more information.
+Prior to running the generated application, the `dxlclient.config` file located in the `myapp-output\config` directory must be modified to include the information necessary to connect the application to the DXL fabric. 
+
+The steps to populate this configuration file are the same as those documented in the OpenDXL Python SDK, see the [OpenDXL Python SDK Samples Configuration page](https://opendxl.github.io/opendxl-client-python/pydoc/sampleconfig.html) for more information.
+
+To run the application ...
 
 ### Run Sample
 
