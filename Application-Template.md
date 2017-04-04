@@ -199,6 +199,12 @@ The purpose of this script is to remove any private configuration settings and f
 
 This script generates redistributable packages of the application for use by others.
 
+> **NOTE:** The distribution script requires the [Sphinx Python Document Generator](http://www.sphinx-doc.org/en/stable/) to be installed. 
+>
+> To install Sphinx, run the following command:
+>
+> `pip install sphinx`
+
 To run the script, execute the following command from the root of the generated application:
 
 `python dist.py`
