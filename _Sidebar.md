@@ -25,6 +25,7 @@
   * [Output](Application-Template#output)
     * [Clean Script](Application-Template#clean-script-cleanpy)
     * [Distribution Script](Application-Template#distribution-script-distpy)
+  * [Example Usage](Application-Template#example-usage)
   * [Application Base Class](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/baseapplication.html)
 * [Client](Client-Template)
   * [Configuration File](Client-Template#configuration-file)
