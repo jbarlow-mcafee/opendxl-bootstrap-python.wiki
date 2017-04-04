@@ -243,7 +243,23 @@ To run the application execute the following command from within the `myapp-outp
 
 `python -m myapp config`
 
-The `config` argument specifies the directory that contains the application configuration which includes the `dxlclient.config` file that contains the information necessary to connect to the DXL fabric.
+The `config` argument specifies the directory that contains the application configuration which includes the `dxlclient.config` file that provides the information necessary to connect to the DXL fabric.
+
+The output from running this command should appear similar to the following:
+
+```python
+Running application ...
+On 'run' callback.
+On 'load configuration' callback.
+Incoming message configuration: queueSize=1000, threadCount=10
+Message callback configuration: queueSize=1000, threadCount=10
+Attempting to connect to DXL fabric ...
+Connected to DXL fabric.
+Registering event callback: eventhandler1
+Registering service: service1
+Registering request callback: service1_requesthandler1
+On 'DXL connect' callback.
+```
 
 ### Run Sample
 
