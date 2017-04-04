@@ -20,7 +20,7 @@ The name used to select the application template when invoking the OpenDXL Boots
 
 For example:
 
-`python -m dxlbootstrap application-template config/application-template.config myapp-output`
+`python -m dxlbootstrap application-template config\application-template.config myapp-output`
 
 # Configuration File
 
@@ -217,4 +217,15 @@ At this point, the distribution file `<app-name>-python-dist-<version>.zip` can 
 
 # Example Usage
 
-The OpenDXL Bootstrap application distribution contains an example _application template_ configuration (`application-template.config`) which is located in the `config` directory. 
+The OpenDXL Bootstrap distribution contains an example "application" template configuration (`application-template.config`) which is located in the `config` directory. 
+
+To generate the example application execute the following command:
+
+`python -m dxlbootstrap application-template config\application-template.config myapp-output`
+
+The parameters are as follows:
+
+* `application-template`: The type of template to use (in this case "application")
+* `config\application-template.config`: The location of the configuration file that provides information about the application that is to be generated
+* `myapp-output`: The location to output the generated application
+
