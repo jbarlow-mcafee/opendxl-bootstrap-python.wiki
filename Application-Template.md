@@ -261,7 +261,7 @@ Registering request callback: service1_requesthandler1
 On 'DXL connect' callback.
 ```
 
-As shown in the output above, a single DXL event callback is registered (`eventhandler1`) along with exposing a DXL service (`service1`) that has an associated request handler (`service1_requesthandler1`).
+As shown in the output above, a single DXL event callback is registered (`eventhandler1`) and a DXL service (`service1`) is exposed that has an associated request handler (`service1_requesthandler1`).
 
 ### Run Sample
 
