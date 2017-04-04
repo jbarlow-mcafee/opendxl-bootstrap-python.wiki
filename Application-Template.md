@@ -219,7 +219,7 @@ At this point, the distribution file `<app-name>-python-dist-<version>.zip` can 
 
 The OpenDXL Bootstrap distribution contains an example "application" template configuration (`application-template.config`) which is located in the `config` directory. 
 
-## Generate Application
+### Generate Application
 
 To generate the example application execute the following command:
 
