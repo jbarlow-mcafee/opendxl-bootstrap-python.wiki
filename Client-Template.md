@@ -19,7 +19,7 @@ The name used to select the client template when invoking the OpenDXL Bootstrap 
 
 For example:
 
-`python -m dxlbootstrap client-template config/client-template.config myclient-output`
+`python -m dxlbootstrap client-template config\client-template.config myclient-output`
 
 # Configuration File
 
