@@ -225,7 +225,7 @@ To generate the example application execute the following command:
 
 `python -m dxlbootstrap application-template config\application-template.config myapp-output`
 
-The parameters are as follows:
+The arguments are as follows:
 
 * `application-template`: The type of template to use (in this case "application")
 * `config\application-template.config`: The location of the configuration file that provides information about the application that is to be generated
@@ -243,7 +243,7 @@ To run the application execute the following command from within the `myapp-outp
 
 `python -m myapp config`
 
-The `config` parameter is the directory that contains the application configuration which includes the `dxlclient.config` file that includes the information necessary to connect to the DXL fabric.
+The `config` argument specifies the directory that contains the application configuration which includes the `dxlclient.config` file that contains the information necessary to connect to the DXL fabric.
 
 ### Run Sample
 
