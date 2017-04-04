@@ -1,3 +1,5 @@
+*Contents*
+
 * [Overview](#Overview)
 * [Configuration File](#configuration-file)
 * [Output](#output)
