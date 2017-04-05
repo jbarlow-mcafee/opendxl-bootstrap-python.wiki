@@ -284,7 +284,7 @@ The output above shows that the application is running, has received a DXL event
 
 > **NOTE:** The structure of the generated application and associated `Dockerfile` is compatible with the automated builds feature of [Docker Hub](https://hub.docker.com) when used in conjunction with source repositories such as [GitHub](https://github.com/).
 >
-> As an example of an automated build, see the [Open DXL ePO Service](https://hub.docker.com/r/opendxl/opendxl-epo-service-python/) which is automatically built via Docker Hub based on the source in GitHub.
+> As an example of an automated build, see the [Open DXL ePO Service](https://hub.docker.com/r/opendxl/opendxl-epo-service-python/) which is automatically built via Docker Hub based on the source code residing in GitHub.
 
 # Example Usage
 
