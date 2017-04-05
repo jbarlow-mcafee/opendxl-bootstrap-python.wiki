@@ -222,6 +222,22 @@ The distribution script for the application performs the following actions:
 
 At this point, the distribution file `<app-name>-python-dist-<version>.zip` can be distributed which contains the application libraries and documentation including installation and usage instructions.
 
+# Docker Support
+
+The generated application includes a [Dockerfile](https://docs.docker.com/engine/reference/builder/) that can be used to build a Docker image of the application.
+
+### Build Image
+
+To build the Docker image execute a command similar to the following from the root directory of the generated application:
+
+`docker build -t myapp:0.0.0 .`
+
+The arguments are as follows:
+
+* `<image-name>:<image-tag>`: The name for the created image and an associated tag (in the example above the image will be named `myapp` and have an associated tag of `0.0.0` which represents its version)
+* `location of the Dockerfile`: The location of the `Dockerfile` (in the example above `.` is specified since the command is run from the root directory of the generated application which contains the `Dockerfile`. 
+
+
 # Example Usage
 
 The OpenDXL Bootstrap distribution contains an example "application" template configuration (`application-template.config`) which is located in the `config` directory. The example application registers a single DXL event listener and exposes a DXL service with a single request handler.
