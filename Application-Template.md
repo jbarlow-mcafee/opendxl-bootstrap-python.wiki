@@ -279,6 +279,10 @@ Request received on topic: '/mycompany/service/myservice/request1'
     with payload: 'service1_requesthandler1 request payload'
 ```
 
+> **NOTE:** The structure of the generated application and associated `Dockerfile` is compatible with the automated builds feature of [Docker Hub](https://hub.docker.com) when used in conjunction with [GitHub](https://github.com/).
+>
+> As an example of an automated build see, the [Open DXL ePO Service](https://hub.docker.com/r/opendxl/opendxl-epo-service-python/) which is automatically built via Docker Hub.
+
 # Example Usage
 
 The OpenDXL Bootstrap distribution contains an example "application" template configuration (`application-template.config`) which is located in the `config` directory. The example application registers a single DXL event listener and exposes a DXL service with a single request handler.
