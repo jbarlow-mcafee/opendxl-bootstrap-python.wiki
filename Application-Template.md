@@ -235,7 +235,17 @@ To build the Docker image execute a command similar to the following from the ro
 The arguments are as follows:
 
 * `<image-name>:<image-tag>`: The name for the created image and an associated tag (in the example above the image will be named `myapp` and have an associated tag of `0.0.0` which represents its version).
-* `location of the Dockerfile`: The location of the `Dockerfile` (in the example above `.` is specified since the command is executed from the root directory of the generated application which contains the `Dockerfile`). 
+* `location of the Dockerfile`: The location of the `Dockerfile` (in the example above `.` is specified since the command is executed from the root directory of the generated application which contains the `Dockerfile`).
+
+### Create Container
+
+Execute a command similar to the following to create a Docker container based on the image created above:
+
+`docker run -d -v /home/myuser/myapp/config:/opt/myapp-config --name myapp myapp:0.0.0`
+
+The arguments are as follows:
+ 
+* `-v <host-directory>:<container-data-volume>`: Specifies a directory on the host that contains the configuration files for the application. The directory on the host is mapped to a virtual location in the container. The location will take the form of `<app-name>-config` based on the application name that was specified in the configuration file used to generate the application.
 
 
 # Example Usage
