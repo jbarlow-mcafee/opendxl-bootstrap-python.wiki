@@ -36,8 +36,6 @@ name=myclient
 fullName=My DXL Client
 clientClassName=MyClient
 copyright=Copyright 2017
-;installRequires=
-;includeExampleMethod=yes
 ```
 
 ## Client Section
