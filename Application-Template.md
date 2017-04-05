@@ -40,12 +40,10 @@ appClassName=MyDxlApplication
 copyright=Copyright 2017
 eventHandlers=eventhandler1
 services=service1
-;installRequires=
 
 [eventhandler1]
 topic=/some/dxl/event/topic
 className=Event1Callback
-;separateThread=yes
 
 [service1]
 serviceType=/mycompany/service/myservice
@@ -54,7 +52,6 @@ requestHandlers=service1_requesthandler1
 [service1_requesthandler1]
 topic=/mycompany/service/myservice/request1
 className=Service1Request1Callback
-;separateThread=yes
 ```
 
 ## Application Section
