@@ -234,8 +234,8 @@ To build the Docker image execute a command similar to the following from the ro
 
 The arguments are as follows:
 
-* `<image-name>:<image-tag>`: The name for the created image and an associated tag (in the example above the image will be named `myapp` and have an associated tag of `0.0.0` which represents its version)
-* `location of the Dockerfile`: The location of the `Dockerfile` (in the example above `.` is specified since the command is run from the root directory of the generated application which contains the `Dockerfile`. 
+* `<image-name>:<image-tag>`: The name for the created image and an associated tag (in the example above the image will be named `myapp` and have an associated tag of `0.0.0` which represents its version).
+* `location of the Dockerfile`: The location of the `Dockerfile` (in the example above `.` is specified since the command is executed from the root directory of the generated application which contains the `Dockerfile`). 
 
 
 # Example Usage
