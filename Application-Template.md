@@ -43,15 +43,15 @@ services=service1
 ;installRequires=
 
 [eventhandler1]
-topic=/some/dxl/topic
+topic=/some/dxl/event/topic
 className=Event1Callback
 ;separateThread=yes
 
 [service1]
 serviceType=/mycompany/service/myservice
-requestHandlers=service1requesthandler1
+requestHandlers=service1_requesthandler1
 
-[service1requesthandler1]
+[service1_requesthandler1]
 topic=/mycompany/service/myservice/request1
 className=Service1Request1Callback
 ;separateThread=yes
