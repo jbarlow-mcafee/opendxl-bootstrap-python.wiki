@@ -36,12 +36,13 @@
   * [Example Usage](Client-Template#example-usage)
   * [Client Base Class](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/baseclient.html)
 
-**Documentation**
-
-* [Release Documentation](https://opendxl.github.io/opendxl-bootstrap-python/pydoc) 
-
 **Supporting Classes**
   * [Message Utilities](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/messageutils.html)
   * [Application Base](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/baseapplication.html)
   * [Client Base](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/baseclient.html)
+
+**Documentation**
+
+* [Release Documentation](https://opendxl.github.io/opendxl-bootstrap-python/pydoc) 
+
 
