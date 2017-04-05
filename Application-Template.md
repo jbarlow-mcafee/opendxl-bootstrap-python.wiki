@@ -249,6 +249,36 @@ The arguments are as follows:
 * `--name <container-name>`: A name for the container that is being created (in the example above `myapp` is specified as the container name).
 * `<image-name>:<image-tag>`: The image name and associated tag to create the container from (in the example above `myapp:0.0.0` is specified which refers to the image that was created in the previous step).
 
+### View Container Log Information
+
+Execute a command similar to the following to view the container log information:
+
+`docker logs myapp`
+
+The arguments are as follows:
+ 
+* `<container-name>`: The name of the container to view log information for (in the example above `myapp` was specified which refers to the container that was created in the previous step).
+
+The following is an example of the log output:
+
+```python
+Running application ...
+On 'run' callback.
+On 'load configuration' callback.
+Incoming message configuration: queueSize=1000, threadCount=10
+Message callback configuration: queueSize=1000, threadCount=10
+Attempting to connect to DXL fabric ...
+Connected to DXL fabric.
+Registering event callback: eventhandler1
+Registering service: service1
+Registering request callback: service1_requesthandler1
+On 'DXL connect' callback.
+Event received on topic: '/some/dxl/event/topic' 
+    with payload: 'eventhandler1 event payload'
+Request received on topic: '/mycompany/service/myservice/request1' 
+    with payload: 'service1_requesthandler1 request payload'
+```
+
 # Example Usage
 
 The OpenDXL Bootstrap distribution contains an example "application" template configuration (`application-template.config`) which is located in the `config` directory. The example application registers a single DXL event listener and exposes a DXL service with a single request handler.
