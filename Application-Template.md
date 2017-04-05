@@ -279,9 +279,9 @@ Request received on topic: '/mycompany/service/myservice/request1'
     with payload: 'service1_requesthandler1 request payload'
 ```
 
-> **NOTE:** The structure of the generated application and associated `Dockerfile` is compatible with the automated builds feature of [Docker Hub](https://hub.docker.com) when used in conjunction with [GitHub](https://github.com/).
+> **NOTE:** The structure of the generated application and associated `Dockerfile` is compatible with the automated builds feature of [Docker Hub](https://hub.docker.com) when used in conjunction with source repositories such as [GitHub](https://github.com/).
 >
-> As an example of an automated build see, the [Open DXL ePO Service](https://hub.docker.com/r/opendxl/opendxl-epo-service-python/) which is automatically built via Docker Hub.
+> As an example of an automated build, see the [Open DXL ePO Service](https://hub.docker.com/r/opendxl/opendxl-epo-service-python/) which is automatically built via Docker Hub based on the source in GitHub.
 
 # Example Usage
 
