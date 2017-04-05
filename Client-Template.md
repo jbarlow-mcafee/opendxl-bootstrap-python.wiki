@@ -6,7 +6,6 @@
   * [Clean Script](#clean-script-cleanpy)
   * [Distribution Script](#distribution-script-distpy)
 * [Example Usage](#example-usage)
-* [Client Base Class](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/baseclient.html)
 
 # Overview
 
