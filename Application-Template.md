@@ -250,9 +250,9 @@ The arguments are as follows:
 * `--name <container-name>`: A name for the container that is being created (in the example above `myapp` is specified as the container name).
 * `<image-name>:<image-tag>`: The image name and associated tag to create the container from (in the example above `myapp:0.0.0` is specified which refers to the image that was created in the previous step).
 
-### View Container Log Information
+### View Container Log Output
 
-Execute a command similar to the following to view the container log information:
+Execute a command similar to the following to view the container log output:
 
 `docker logs myapp`
 
