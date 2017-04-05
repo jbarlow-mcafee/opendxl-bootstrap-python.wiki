@@ -39,7 +39,7 @@
 **Documentation**
 
 * [Release Documentation](https://opendxl.github.io/opendxl-bootstrap-python/pydoc) 
-* Bootstrap Supporting Classes
+* Supporting Classes
   * [Message Utilities](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/messageutils.html)
   * [Application Base](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/baseapplication.html)
   * [Client Base](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/baseclient.html)
