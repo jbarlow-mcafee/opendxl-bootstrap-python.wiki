@@ -245,8 +245,7 @@ Execute a command similar to the following to create a Docker container based on
 
 The arguments are as follows:
  
-* `-v <host-directory>:<container-data-volume>`: Specifies a directory on the host that contains the configuration files for the application. The directory on the host is mapped to a virtual location in the container. The location will take the form of `<app-name>-config` based on the application name that was specified in the configuration file used to generate the application.
-
+* `-v <host-directory>:<container-data-volume>`: Specifies a directory on the host that contains the configuration files for the application. The directory on the host is mapped to a virtual location in the container. The location in the container will take the form of `/opt/<app-name>-config` based on the `name` of the application specified in the configuration file used to generate the application.
 
 # Example Usage
 
