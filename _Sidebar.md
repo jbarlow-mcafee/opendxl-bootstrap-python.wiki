@@ -27,14 +27,12 @@
     * [Distribution Script](Application-Template#distribution-script-distpy)
   * [Docker Support](Application-Template#docker-support)
   * [Example Usage](Application-Template#example-usage)
-  * [Application Base Class](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/baseapplication.html)
 * [Client](Client-Template)
   * [Configuration File](Client-Template#configuration-file)
   * [Output](Client-Template#output)
     * [Clean Script](Client-Template#clean-script-cleanpy)
     * [Distribution Script](Client-Template#distribution-script-distpy)
   * [Example Usage](Client-Template#example-usage)
-  * [Client Base Class](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/baseclient.html)
 
 **Supporting Classes**
   * [Message Utilities](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/messageutils.html)
