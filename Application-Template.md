@@ -280,7 +280,7 @@ Request received on topic: '/mycompany/service/myservice/request1'
     with payload: 'service1_requesthandler1 request payload'
 ```
 
-The output above shows that the application is running and has received a DXL event and responded to a request that was received via an exposed DXL service.
+The output above shows that the application is running, has received a DXL event, and responded to a request that was received via an exposed DXL service.
 
 > **NOTE:** The structure of the generated application and associated `Dockerfile` is compatible with the automated builds feature of [Docker Hub](https://hub.docker.com) when used in conjunction with source repositories such as [GitHub](https://github.com/).
 >
