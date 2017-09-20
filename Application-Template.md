@@ -218,7 +218,7 @@ To run the distribution script, execute the following command from the root of t
 `python dist.py`
 
 The distribution script for the application performs the following actions:
-* The application directory and file structure is cleaned (see [clean script](#clean-script-cleanpy)). This will result in any changes to the "working" configuration and sample configuration files being reverted to the values in the associated `.dist` files. Also, any extra files found in the configuration and sample configuration directories will be removed. _This cleaning is done to prevent private configuration settings and files from being included in the distribution_. 
+* The application directory and file structure is cleaned (see [clean script](#clean-script-cleanpy)). This will result in any changes to the "working" configuration and sample configuration files being reverted to the values in the associated "default" configuration files. Also, any extra files found in the configuration and sample configuration directories will be removed. _This cleaning is done to prevent private configuration settings and files from being included in the distribution_. 
 * The distribution directory is created (`app\dist`).
 * The documentation for the application is generated (from `app\doc`) and placed in the `doc` sub-directory of the distribution directory.
 * The sample and its associated configuration files (from `app\sample`) are copied into the `sample` sub-directory of the distribution directory.
