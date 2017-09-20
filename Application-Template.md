@@ -113,13 +113,17 @@ The following file structure will be created in the specified output directory w
     app.py
     eventhandlers.py (if event handlers are defined in configuration)
     requesthandlers.py (if request handlers are defined in configuration)
+    _config\
+        app\
+            <app-name>.config    
+            dxlclient.config
+            logging.config
+        sample\
+            dxlclient.config    
 config\
     <app-name>.config    
-    <app-name>.config.dist
     dxlclient.config
-    dxlclient.config.dist
     logging.config
-    logging.config.dist
 doc\
     sdk\
         README.html
@@ -131,7 +135,6 @@ sample\
         basic_sample.py
     common.py
     dxlclient.config    
-    dxlclient.config.dist
 clean.py
 dist.py
 Dockerfile
