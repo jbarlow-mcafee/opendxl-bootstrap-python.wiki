@@ -134,7 +134,7 @@ To run the script, execute the following command from the root of the generated 
 `python dist.py`
 
 The distribution script for the client performs the following actions:
-* The client directory and file structure is cleaned (see [clean script](#clean-script-cleanpy)). This will result in any changes to the "working" sample configuration files being reverted to the values in the associated `.dist` files. Also, any extra files found in the sample configuration directories will be removed. _This cleaning is done to prevent private configuration settings and files from being included in the distribution_. 
+* The client directory and file structure is cleaned (see [clean script](#clean-script-cleanpy)). This will result in any changes to the "working" sample configuration files being reverted to the values in the associated "default" configuration files. Also, any extra files found in the sample configuration directories will be removed. _This cleaning is done to prevent private configuration settings and files from being included in the distribution_. 
 * The distribution directory is created (`client\dist`).
 * The documentation for the client is generated (from `client\doc`) and placed in the `doc` sub-directory of the distribution directory.
 * The sample and its associated configuration files (from `client\sample`) are copied into the `sample` sub-directory of the distribution directory.
