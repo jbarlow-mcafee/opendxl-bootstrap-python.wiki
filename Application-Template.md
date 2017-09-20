@@ -165,7 +165,7 @@ Each of the files and directories listed above are described in detail below.
 |  | eventhandlers.py | The `eventhandlers` module contains the generated event handler callback classes. A unique callback class will be generated for each of the event handlers defined via the `eventHandlers` property of the `application-template` configuration file. By default, each event handler will log the event messages that are received. |
 |  | requesthandlers.py | The `requesthandlers` module contains the generated request handler callback classes. A unique callback class will be generated for each of the request handlers defined via the `requestHandlers` property  for each service defined in the `application-template` configuration file. |
 | \\<app-name\>\\_config\\ | |  |
-| \\<app-name\>\\_config\\app\\ | |  |
+| \\<app_name\>\\_config\\app\\ | |  |
 | \\<app-name\>\\_config\\sample\\ | |  |
 | \\config\\ | | The directory containing the configuration files for the application. |
 | | \<app-name\>.config | "Working" version of the application configuration file (see `.dist` file below). This file may be edited to allow for in-place testing of the application (see use in [Tutorial](Tutorial-Part-1%3A-Overview)). However, running the [clean](#clean-script-cleanpy) or [distribution](#distribution-script-distpy) scripts will revert the values in this file to those contained in the  `<app-name>.config.dist` file. |
