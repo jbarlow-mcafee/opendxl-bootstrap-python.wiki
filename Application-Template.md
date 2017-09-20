@@ -168,11 +168,14 @@ Each of the files and directories listed above are described in detail below.
 |  | eventhandlers.py | The `eventhandlers` module contains the generated event handler callback classes. A unique callback class will be generated for each of the event handlers defined via the `eventHandlers` property of the `application-template` configuration file. By default, each event handler will log the event messages that are received. |
 |  | requesthandlers.py | The `requesthandlers` module contains the generated request handler callback classes. A unique callback class will be generated for each of the request handlers defined via the `requestHandlers` property  for each service defined in the `application-template` configuration file. |
 | \\<app_name\>\\_config\\ | |  |
+| | __init__.py | |
 | \\<app_name\>\\_config\\app\\ | |  |
+| | __init__.py | |
 | | \<app_name\>.config | Configuration file that contains settings specific to the application. _This file should be updated to include settings that allow users to configure the application_. This is the application configuration file that will be included in the redistributable packages generated via the [distribution script](#distribution-script-distpy). |
 | | dxlclient.config | Configuration file that contains settings for configuring the DXL client to connect to the DXL fabric. This is the DXL client configuration file that will be included in the redistributable packages generated via the [distribution script](#distribution-script-distpy). |
 | | logging.config | Configuration file that contains logging settings for the application. This is the logging configuration file that will be included in the redistributable packages generated via the [distribution script](#distribution-script-distpy). |
 | \\<app_name\>\\_config\\sample\\ | |  |
+| | __init__.py | |
 | | dxlclient.config | Configuration file that contains settings for configuring the DXL client to connect to the DXL fabric in the samples. This is the DXL client configuration file for the samples that will be included in the application distribution file (`<app_name>-python-dist-<version>.zip`) generated via the [distribution script](#distribution-script-distpy). | 
 | \\config\\ | | The directory containing the configuration files for the application. |
 | | \<app_name\>.config | "Working" version of the application configuration file (see `.dist` file below). This file may be edited to allow for in-place testing of the application (see use in [Tutorial](Tutorial-Part-1%3A-Overview)). However, running the [clean](#clean-script-cleanpy) or [distribution](#distribution-script-distpy) scripts will revert the values in this file to those contained in the  `<app_name>.config.dist` file. |
