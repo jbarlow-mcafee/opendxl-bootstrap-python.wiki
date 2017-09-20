@@ -114,11 +114,14 @@ The following file structure will be created in the specified output directory w
     eventhandlers.py (if event handlers are defined in configuration)
     requesthandlers.py (if request handlers are defined in configuration)
     _config\
+        __init__.py
         app\
+            __init__.py
             <app_name>.config    
             dxlclient.config
             logging.config
         sample\
+            __init__.py
             dxlclient.config    
 config\
     <app_name>.config    
