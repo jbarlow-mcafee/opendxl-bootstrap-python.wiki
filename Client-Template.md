@@ -98,7 +98,7 @@ Each of these files and directories are described in detail below.
 | \\<client_name\>\\ |  | This directory is the client package that contains the generated client modules. |
 |  | \_\_init\_\_.py  | Initialization module for the client package. This file contains the version number for the client. The `__version__` value should be updated to reflect the current version of the client. |
 |  | client.py | The `client` module that contains the generated main client class. The generated client class derives the `Client` base class which is a part of the OpenDXL Bootstrap library. For complete information regarding the `Client` base class see [this page](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/baseclient.html).|
-| \\<client_name\>\\_config\\ | | This directory (and its sub-directories) contain the "default" configuration files for the application and its related samples. |
+| \\<client_name\>\\_config\\ | | This directory (and its sub-directories) contain the "default" configuration files for the client samples. |
 | | \_\_init\_\_.py | Initialization module for the configuration package. |
 | \\<client_name\>\\_config\\sample\\ | | This directory contains the "default" configuration files for the samples. |
 | | \_\_init\_\_.py | Initialization module for the sample configuration package. |
