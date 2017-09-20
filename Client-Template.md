@@ -98,6 +98,11 @@ Each of these files and directories are described in detail below.
 | \\<client-name\>\\ |  | This directory is the client package that contains the generated client modules. |
 |  | \_\_init\_\_.py  | Initialization module for the client package. This file contains the version number for the client. The `__version__` value should be updated to reflect the current version of the client. |
 |  | client.py | The `client` module that contains the generated main client class. The generated client class derives the `Client` base class which is a part of the OpenDXL Bootstrap library. For complete information regarding the `Client` base class see [this page](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/baseclient.html).|
+| \\<client-name\>\\_config\\ | | This directory (and its sub-directories) contain the "default" configuration files for the application and its related samples. |
+| | \_\_init\_\_.py | Initialization module for the configuration package. |
+| \\<client-name\>\\_config\\sample\\ | | This directory contains the "default" configuration files for the samples. |
+| | \_\_init\_\_.py | Initialization module for the sample configuration package. |
+| | dxlclient.config | Configuration file that contains settings for configuring the DXL client to connect to the DXL fabric in the samples. This is the DXL client configuration file for the samples that will be included in the client distribution file (`<client-name>-python-dist-<version>.zip`) generated via the [distribution script](#distribution-script-distpy). | 
 | \\doc\\ | | The root documentation directory containing the source files for end-user client documentation. The documentation source files are written using [reStructuredText](http://www.sphinx-doc.org/en/stable/rest.html) and converted to final documentation using the [Sphinx documentation generator](http://www.sphinx-doc.org/en/stable/). 
 | | conf.py |The Sphinx build configuration file (contains configuration needed to customize Sphinx input and output behavior). |
 | \\doc\\sdk\\ | | Directory containing source files for end-user client documentation. |
@@ -107,7 +112,6 @@ Each of these files and directories are described in detail below.
 | \\sample\\ | | This directory contains the samples for the client. These samples will be included in the client distribution file (`<client-name>-python-dist-<version>.zip`) when the [distribution script](#distribution-script-distpy) is executed.  |
 | | common.py | The `common` module that is shared between the samples for the client. This module contains code to initialize logging and the location of the DXL client configuration to use in the samples.  |
 | | dxlclient.config | "Working" version of the DXL client configuration file (see .dist file below) for the samples. This file may be edited to allow for in-place testing of the client samples (see use in [Tutorial](Tutorial-Part-1%3A-Overview)).  However, running the [clean](#clean-script-cleanpy) or [distribution](#distribution-script-distpy) scripts will revert the values in this file to those contained in the samples' `dxlclient.config.dist` file. |
-| | dxlclient.config.dist | Configuration file that contains settings for configuring the DXL client to connect to the DXL fabric in the samples. This is the DXL client configuration file for the samples that will be included in the client distribution file (`<client-name>-python-dist-<version>.zip`) generated via the [distribution script](#distribution-script-distpy). | 
 | \\sample\\basic\\ | | Directory containing "basic" samples for the client. |
 | | basic_sample.py | The "basic" sample that is generated for the client. By default, this client will invoke the example method of the client (if the `includeExampleMethod` was set to `Yes` in the `client-template` configuration file when generating the client). |
 
