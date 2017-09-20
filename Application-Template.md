@@ -195,7 +195,7 @@ Each of the files and directories listed above are described in detail below.
 
 ## Clean Script (`clean.py`)
 
-This script cleans the application directory and file structure. This will result in any changes to the configuration and sample configuration files being reverted to the values in the associated "default" configuration files (see \`<app_name>\_config\` directory above). Also, any extra files found in the configuration and sample configuration directories will be removed. Finally, any compiled Python files (`.pyc`) found in the application directory structure will be removed.
+This script cleans the application directory and file structure. This will result in any changes to the configuration and sample configuration files being reverted to the values in the associated "default" configuration files (see `\<app_name>\_config\` directory above). Also, any extra files found in the configuration and sample configuration directories will be removed. Finally, any compiled Python files (`.pyc`) found in the application directory structure will be removed.
 
 To run the script, execute the following command from the root of the generated application:
 
