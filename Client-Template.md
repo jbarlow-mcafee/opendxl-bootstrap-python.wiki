@@ -58,6 +58,11 @@ The following file structure will be created in the specified output directory w
 <client-name>\
     __init__.py
     client.py
+    _config\
+        __init__.py
+        sample\
+            __init__.py
+            dxlclient.config
 doc\
     sdk\
         README.html
@@ -68,8 +73,7 @@ sample\
     basic\
         basic_sample.py
     common.py
-    dxlclient.config    
-    dxlclient.config.dist
+    dxlclient.config        
 clean.py
 dist.py
 LICENSE
