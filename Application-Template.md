@@ -110,6 +110,7 @@ The following file structure will be created in the specified output directory w
 <app_name>\
     __init__.py
     __main__.py
+    _version.py
     app.py
     eventhandlers.py (if event handlers are defined in configuration)
     requesthandlers.py (if request handlers are defined in configuration)
