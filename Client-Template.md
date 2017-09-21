@@ -57,6 +57,7 @@ The following file structure will be created in the specified output directory w
 ```
 <client_name>\
     __init__.py
+    _version.py
     client.py
     _config\
         __init__.py
@@ -96,7 +97,8 @@ Each of these files and directories are described in detail below.
 | | README.md | README information that is typically used to describe a repository that contains the client source code such as [GitHub](https://github.com). _This file should be updated to include client-specific information_. |
 | | setup.py | The setup script that is primarily used for building, distributing, and installing the client. |
 | \\<client_name\>\\ |  | This directory is the client package that contains the generated client modules. |
-|  | \_\_init\_\_.py  | Initialization module for the client package. This file contains the version number for the client. The `__version__` value should be updated to reflect the current version of the client. |
+|  | \_\_init\_\_.py  | Initialization module for the client package. |
+|  | _version.py  | This file contains the version number for the client. The `__version__` value should be updated to reflect the current version of the client. |
 |  | client.py | The `client` module that contains the generated main client class. The generated client class derives the `Client` base class which is a part of the OpenDXL Bootstrap library. For complete information regarding the `Client` base class see [this page](https://opendxl.github.io/opendxl-bootstrap-python/pydoc/baseclient.html).|
 | \\<client_name\>\\_config\\ | | This directory (and its sub-directories) contain the "default" configuration files for the client samples. |
 | | \_\_init\_\_.py | Initialization module for the configuration package. |
