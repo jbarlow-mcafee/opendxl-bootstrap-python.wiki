@@ -5,6 +5,6 @@ This portion of the tutorial walks through the installation of the OpenDXL Boots
 1. Extract the distribution file (.zip).
 1. Use ``pip`` to install the Python wheel (.whl) file located in the ``lib`` directory of the extracted distribution.
 
-    ``pip install dxlbootstrap-<version>-py2.7-none-any.whl``
+    ``pip install dxlbootstrap-<version>-py2.py3-none-any.whl``
 
 [Continue to next step, Creating the application](Tutorial-Part-3%3A-Create-Application)

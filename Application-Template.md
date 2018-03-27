@@ -66,6 +66,7 @@ The `[Application]` section is used to specify information about the application
 | eventHandlers | no | A comma delimited list of event handler names. For each handler specified, a corresponding section must be defined within this configuration file (See ["Event Handler" section](#event-handler-section) below). |
 | services | no | A comma delimited list of service names. For each service specified, a corresponding section must be defined within this configuration file (See ["Service" section](#service-section) below). |
 | installRequires | no | A comma delimited list of Python packages the application requires. These packages will be added to the appropriate files (setup.py, etc.) |
+| languageVersion | no | The Python language version that the application requires. This is used to control the version information in the generated packaging and documentation files. Specify "2" (for Python 2.x only), "3" (for Python 3.x only), or "universal" (for both Python 2.x and Python 3.x). (Defaults to "2").
 
 ## Event Handler Section
 
@@ -224,7 +225,7 @@ The distribution script for the application performs the following actions:
 * The distribution directory is created (`app\dist`).
 * The documentation for the application is generated (from `app\doc`) and placed in the `doc` sub-directory of the distribution directory.
 * The sample and its associated configuration files (from `app\sample`) are copied into the `sample` sub-directory of the distribution directory.
-* The application libraries are created (.zip, .egg, .whl) and placed into the `lib` sub-directory of the distribution directory.
+* The application libraries are created (.zip, .whl) and placed into the `lib` sub-directory of the distribution directory.
 * The configuration files for the application (from `app\config`) are copied into the `config` sub-directory of the distribution directory.
 * The `README.html` file from the `app\doc\sdk` directory is copied into the root of the distribution directory.
 * The distribution file `<app_name>-python-dist-<version>.zip` is created and includes the generated documentation, samples, libraries, configuration files, and README files for the application. _This distribution file contains all of the components necessary to install and run the application along with documentation providing installation and usage instructions_.
@@ -308,7 +309,7 @@ The first step is to install the OpenDXL Bootstrap application.
 1. Extract the distribution file (.zip).
 1. Use ``pip`` to install the Python wheel (.whl) file located in the ``lib`` directory of the extracted distribution.
 
-    ``pip install dxlbootstrap-<version>-py2.7-none-any.whl``
+    ``pip install dxlbootstrap-<version>-py2.py3-none-any.whl``
 
 ### Generate Application
 

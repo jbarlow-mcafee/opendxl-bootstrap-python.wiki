@@ -48,6 +48,7 @@ The `[Client]` section is used to specify information about the client that is g
 | clientClassName | yes | The name of the client class (Python class name) |
 | copyright | no | Copyright information for the client |
 | installRequires | no | A comma delimited list of Python packages the client requires. These packages will be added to the appropriate files (setup.py, etc.) |
+| languageVersion | no | The Python language version that the application requires. This is used to control the version information in the generated packaging and documentation files. Specify "2" (for Python 2.x only), "3" (for Python 3.x only), or "universal" (for both Python 2.x and Python 3.x). (Defaults to "2").
 | includeExampleMethod | no | Whether to include an example method in the client class that demonstrates wrapping a DXL service invocation. (defaults to "yes") |
 
 # Output
@@ -140,7 +141,7 @@ The distribution script for the client performs the following actions:
 * The distribution directory is created (`client\dist`).
 * The documentation for the client is generated (from `client\doc`) and placed in the `doc` sub-directory of the distribution directory.
 * The sample and its associated configuration files (from `client\sample`) are copied into the `sample` sub-directory of the distribution directory.
-* The client libraries is created (.zip, .egg, .whl) and placed into the `lib` sub-directory of the distribution directory.
+* The client libraries is created (.zip, .whl) and placed into the `lib` sub-directory of the distribution directory.
 * The `README.html` file from the `client\doc\sdk` directory is copied into the root of the distribution directory.
 * The distribution file `<client_name>-python-dist-<version>.zip` is created and includes the generated documentation, samples, libraries, and README files for the client. _This distribution file contains all of the components necessary to install the client along with documentation providing installation and usage instructions_.
 
@@ -159,7 +160,7 @@ The first step is to install the OpenDXL Bootstrap application.
 1. Extract the distribution file (.zip).
 1. Use ``pip`` to install the Python wheel (.whl) file located in the ``lib`` directory of the extracted distribution.
 
-    ``pip install dxlbootstrap-<version>-py2.7-none-any.whl``
+    ``pip install dxlbootstrap-<version>-py2.py3-none-any.whl``
 
 ### Generate Client
 

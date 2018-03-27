@@ -205,7 +205,6 @@ Open the `basic_sample.py` file within the `sample\basic` directory for editing.
 Change the following code in the sample from:
 
 ```python
-# Send request that will trigger request callback 'geolocation_service_hostlookup'
 MessageUtils.encode_payload(req, "geolocation_service_hostlookup request payload")
 ```
 

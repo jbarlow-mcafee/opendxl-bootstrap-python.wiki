@@ -41,7 +41,7 @@ The distribution script for the application performed the following actions:
 * The distribution directory was created (`app\dist`).
 * The documentation for the application was generated (from `app\doc`) and placed in the `doc` sub-directory of the distribution directory.
 * The sample and its associated configuration files (from `app\sample`) were copied into the `sample` sub-directory of the distribution directory.
-* The application libraries were created (.zip, .egg, .whl) and placed into the `lib` sub-directory of the distribution directory.
+* The application libraries were created (.zip, .whl) and placed into the `lib` sub-directory of the distribution directory.
 * The configuration files for the application (from `app\config`) were copied into the `config` sub-directory of the distribution directory.
 * The `README.html` file from the `app\doc\sdk` directory was copied into the root of the distribution directory.
 * The distribution file `<app-name>-python-dist-<version>.zip` was created and includes the generated documentation, samples, libraries, configuration files, and README files for the application. _This distribution file contains all of the components necessary to install and run the application along with documentation providing installation and usage instructions_.
@@ -79,7 +79,7 @@ The distribution script for the client performed the following actions:
 * The distribution directory was created (`client\dist`).
 * The documentation for the client was generated (from `client\doc`) and placed in the `doc` sub-directory of the distribution directory.
 * The sample and its associated configuration files (from `client\sample`) were copied into the `sample` sub-directory of the distribution directory.
-* The client libraries were created (.zip, .egg, .whl) and placed into the `lib` sub-directory of the distribution directory.
+* The client libraries were created (.zip, .whl) and placed into the `lib` sub-directory of the distribution directory.
 * The `README.html` file from the `client\doc\sdk` directory was copied into the root of the distribution directory.
 * The distribution file `<client-name>-python-dist-<version>.zip` was created and includes the generated documentation, samples, libraries, and README files for the client. _This distribution file contains all of the components necessary to install the client along with documentation providing installation and usage instructions_.
 

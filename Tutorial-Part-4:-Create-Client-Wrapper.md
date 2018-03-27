@@ -14,10 +14,10 @@ MessageUtils.dict_to_json_payload(req, req_dict)
 
 res = client.sync_request(req, timeout=30)
 if res.message_type is not Message.MESSAGE_TYPE_ERROR:
-    print "Response for geolocation_service_hostlookup: '{0}'".format(MessageUtils.decode_payload(res))
+    print("Response for geolocation_service_hostlookup: '{0}'".format(MessageUtils.decode_payload(res)))
 else:
-    print "Error invoking service with topic '{0}': {1} ({2})".format(
-        request_topic, res.error_message, res.error_code)
+    print("Error invoking service with topic '{0}': {1} ({2})".format(
+        request_topic, res.error_message, res.error_code))
 ```
 
 While not overly complex, there are several aspects of this code worth noting:
@@ -253,16 +253,16 @@ Next, after the statement that prints out the response from the initial `host_lo
 
 ```python
 # Print out the response (convert dictionary to JSON for pretty printing)
-print "Response:\n{0}".format(
-    MessageUtils.dict_to_json(resp_dict, pretty_print=True))
+print("Response:\n{0}".format(
+    MessageUtils.dict_to_json(resp_dict, pretty_print=True)))
 ```
 
 Add the following lines:
 
 ```python
-print "\nCSV:\n{0}".format(client.host_lookup(host, out_format="csv"))
-print "\nXML:\n{0}".format(client.host_lookup(host, out_format="xml"))
-print "\nJSON:\n{0}".format(client.host_lookup(host, out_format="json"))
+print("\nCSV:\n{0}".format(client.host_lookup(host, out_format="csv")))
+print("\nXML:\n{0}".format(client.host_lookup(host, out_format="xml")))
+print("\nJSON:\n{0}".format(client.host_lookup(host, out_format="json")))
 
 ```
 
