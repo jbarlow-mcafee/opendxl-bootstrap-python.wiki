@@ -34,7 +34,7 @@ The following is an example of a valid `client-template` configuration file.
 name=myclient
 fullName=My DXL Client
 clientClassName=MyClient
-copyright=Copyright 2017
+copyright=Copyright 2018
 ```
 
 ## Client Section

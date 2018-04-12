@@ -36,7 +36,7 @@ The following is an example of a valid `application-template` configuration file
 name=myapp
 fullName=My DXL Application
 appClassName=MyDxlApplication
-copyright=Copyright 2017
+copyright=Copyright 2018
 eventHandlers=eventhandler1
 services=service1
 

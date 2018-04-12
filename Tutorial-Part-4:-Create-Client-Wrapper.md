@@ -61,7 +61,7 @@ The Bootstrap application requires a configuration file that defines the propert
 name=geolocationclient
 fullName=Geolocation Client
 clientClassName=GeolocationClient
-copyright=Copyright 2017
+copyright=Copyright 2018
 includeExampleMethod=yes
 ```
 

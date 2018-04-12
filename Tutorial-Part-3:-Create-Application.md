@@ -25,7 +25,7 @@ The Bootstrap application requires a configuration file that defines the propert
 name=geolocationservice
 fullName=Geolocation Service
 appClassName=GeolocationService
-copyright=Copyright 2017
+copyright=Copyright 2018
 services=geolocation_service
 installRequires=requests
 
